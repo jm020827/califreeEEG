@@ -19,7 +19,11 @@ source .venv/bin/activate
 
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
-python -m pip install -e .
+if [[ "${CFEG_RUN_TESTS:-1}" == "1" ]]; then
+  python -m pip install -e '.[dev]'
+else
+  python -m pip install -e .
+fi
 
 if [[ "${CFEG_ENABLE_REVE:-1}" == "1" ]]; then
   python -m pip install -e '.[reve]'
