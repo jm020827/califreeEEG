@@ -1,0 +1,22 @@
+{
+  "question": "Do measured acquisition-condition inputs improve frozen-REVE decoding in unseen people under actual paired wet/dry electrode conditions?",
+  "dataset": "Zhu2021 wearable, Figshare13560281;102 participants;12targets;wet/dry and measured per-block8-channel impedance",
+  "source_validation_test_users": [62,20,20],
+  "fixed_source_audit_users": [1,2,3,4,5],
+  "mapping_corrections": "University EEG README explicitly specifies electrode1=dry,2=wet; target frequencies follow character order9.25,11.25,13.25,9.75,... rather than ascending; canonical labels remapped by actual frequency",
+  "impedance_alignment_audit": "README impedance labels conflict with released data: raw axes average261.6749 and19.6317kOhm, matching the paper's dry261.67 and wet19.63. Adopt raw-index alignment as exploratory only; author has not confirmed block-level alignment. No-condition and type-only comparisons do not depend on impedance alignment.",
+  "methods": ["no_condition","electrode_type","type_impedance"],
+  "matched_control": "Identical zero-initialized external residual adapter and condition-gate architecture, initial weights, source batches and updates; only available metadata differs",
+  "seeds": [42,123,456],
+  "fits": 9,
+  "personal_budgets_total": [0,5,12,24],
+  "personal_protocols": ["self_wet","self_dry","wet_to_dry"],
+  "support_query": "Support blocks1and2 reserved; fixed query blocks3-10; same dry query for self-dry and wet-to-dry",
+  "transfer_accounting": "Wet-to-dry may use historical labeled wet trials. Zero new dry labels is not zero total personal labels.",
+  "selection": "Validation users only for checkpoint and personal settings; test rows never drive updates/selection",
+  "references": "Verified FBCCA and source-validation-selected personal-templateCCA fusion at12/24labels; below12 uses FBCCA without calibration",
+  "limits": ["Both electrode types are present in source training; not zero-shot to an entirely novel sensor type", "Wet and dry recordings are not simultaneous clean/noisy waveform pairs", "No evidence of shorter installation time or uncontrolled loose contact", "Measured impedance may itself have an acquisition cost", "Impedance alignment inferred from published aggregate means and not author-confirmed; its condition is exploratory", "Pretraining overlap not audited"],
+  "runtime": "Sequentially after V5, sharedGPU5,12GiB PyTorch allocation ceiling, same absolute deadline as V5",
+  "wandb_group": "20261208_wearable_conditions_v1",
+  "sources": ["https://bci.med.tsinghua.edu.cn/upload/zhufangkun/Readme.pdf", "https://www.mdpi.com/1424-8220/21/4/1256", "https://figshare.com/articles/dataset/An_Open_Dataset_for_Wearable_SSVEP-Based_Brain-Computer_Interfaces/13560281"]
+}

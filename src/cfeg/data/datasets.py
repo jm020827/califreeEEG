@@ -10,6 +10,11 @@ from cfeg.data.io_hdf5 import read_sample
 from cfeg.data.schema import EEGSample, load_manifest
 
 
+def ssvep_directory(name: str) -> str:
+    """Native MAT row order and stimulus phase were corrected in Wang v2."""
+    return {"wang": "wang_v2", "beta": "beta_v1"}[name]
+
+
 class EEGProcessedDataset(Dataset):
     def __init__(self, processed_dirs: list[str | Path], indices: list[int] | None = None):
         self.roots = [Path(p) for p in processed_dirs]

@@ -1,0 +1,11 @@
+{
+  "status": "exploratory_extension_defined_after_initial_baseline_results",
+  "reason": "Test whether calibration is truly reduced against strong same-method personalization, not just a weaker traditional reference.",
+  "condition": "V7 line regression dataset. All model selection between different calibrators and all mixing coefficients come from validation participants only.",
+  "estimation": "Support counts per person 0, 1, 3, 6, 12, 24, 48. Early blocks only. Use all 12 candidate frequencies as a shared physical coordinate system. Never use the query set to fit individual statistics. Retain one-record-at-a-time zero-history inference.",
+  "policy": "Treat a person's harmonic response as latent context shared across targets. Use across-user population means, personalized matched coefficients, per-harmonic similarities and evidence from other labeled frequencies. Probe an other-electrode history, and include a prior-only control. Compute full calibration curves and same-person comparisons with 48 labels.",
+  "id_probe": "One shuffled-person negative-control during training; no held-out person used as another person's calibration.",
+  "provenance": "Heterogeneous stems are inspired by HPT, no robot or general EEG model weights. Calibration here means labeled EEG from the new subject; preliminary source training counts are separate.",
+  "external": "Use fixed trained zero-history scorers on Nakanishi, BETA, Wang and Dong with eight channels, known montage and stimulus protocol. Average five trained models without fitting on external people. Include an explicit phase-independent comparison and FBCCA. No external set for neural selection.",
+  "risk": "These datasets were used in previous project rounds. Treat all results as exploratory. No open-world contact or setup-time claim."
+}

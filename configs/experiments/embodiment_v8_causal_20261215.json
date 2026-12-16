@@ -1,0 +1,12 @@
+{
+  "status":"follow-up motivated by the gap between 78.48 percent no history and 88.53 percent with 48 labels. Exploratory in the same re-used participants.",
+  "hypothesis":"A decoder can build a user context from its confident past predictions during ordinary use, without asking the new user to label any example.",
+  "source":"Fixed V7 paired_noise out-of-fold models with trial-local line suppression. Never re-fit on test or surrounding query labels.",
+  "primary":"Strict streaming from empty state on fixed dry blocks 5-10, 72 predictions per user. Every trial scored before its own update. No early-block prior, no interactive feedback, no target balance and no future queries.",
+  "ordering":"The released target axis is sorted, not acquisition order. Preserve block chronology and independently permute each block using ten fixed seeds; report mean over orders per participant. Decoder never receives block or position.",
+  "alternatives":["zero-history frozen","past unlabeled EEG with predicted targets","random incorrect association control","past true target after each prediction, for interpretation only","12/24/48 preceding unlabeled windows at a separate acquisition cost, fixed same queries, no updates","48 prior supervised reference"],
+  "selection":"Use only each fold's validation participants to choose minimum confidence, global or local sharing, and strength. Use frozen teacher pseudo labels to prevent self-reinforcement; primary fold selection based on mean of first three validation orders. Keep all folds including negative outcomes.",
+  "generalization":"Repeat at zero labels with a reset for each person/headband and no user ID. Other-device paired support from the same test participant is disallowed for this experiment.",
+  "uncertainty":"Participant paired bootstrap on order means. Report first and last block vs their corresponding frozen predictions and the fraction of participants worse off. Do not count orders as independent people.",
+  "limitations":["simulated streaming, not live EEG","same-session only","ordinary use accumulates unlabeled history, not the same as a stateless first decision","earlier unlabeled windows carry acquisition cost even without labels"]
+}

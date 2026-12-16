@@ -1,0 +1,91 @@
+{
+  "status": "designed_not_executed",
+  "title": "강한 해독기와 실제 전극 전이를 이용한 개인 보정 자료 감소 검증",
+  "question": "Can source-trained low-rank signal filters preserve a calibrated decoder's accuracy with fewer personal labeled trials under real dry-electrode conditions?",
+  "rationale": "V5 learned readouts and raw EEG models remained below FBCCA; acquisition metadata improved dry accuracy only slightly. Keep a strong rule-based decoder and test signal filtering plus deployment-matched support/query episodes, rather than another unconstrained classifier.",
+  "dataset": {
+    "id": "wearable_zhu2021",
+    "subjects": 102,
+    "targets": 12,
+    "native_channels": 8,
+    "input_sfreq_hz": 200,
+    "input_seconds": 2,
+    "processed_input": "Reuse verified processed EEG from wearable_conditions_v1; native target order remapped to ascending physical frequency",
+    "split_seeds": [42, 123, 456, 2026, 3407],
+    "users_per_split": {"source": 62, "validation": 20, "test": 20},
+    "fixed_audit_users_in_source": [1, 2, 3, 4, 5],
+    "caveat": "Previously inspected public cohort, including some reused splits. Five repetitions do not constitute a new untouched cohort."
+  },
+  "personal_protocol": {
+    "total_labeled_trials": [0, 12, 24, 48],
+    "support_blocks_reserved": [1, 2, 3, 4],
+    "query_blocks_fixed": [5, 6, 7, 8, 9, 10],
+    "query_trials_per_person_per_electrode": 72,
+    "nested_support": "One randomized balanced 12-target order in each reserved block; use prefixes of 0/12/24/48; same support IDs and later query IDs for all methods",
+    "primary_profile": "dry support to later dry query",
+    "secondary_profile": "wet support to dry query, reported separately from zero total personal calibration",
+    "secondary_temporal_requirement": "Interpret as historical-wet reuse only for confirmed wet-first participants. Extract only subject index and wearing-order field from the original public subject-information file; demographics and questionnaires are not model inputs. If ordering cannot be validated, label offline transfer and exclude causal historical-reuse claims.",
+    "extra_unlabeled_personal_trials": 0,
+    "inference": "One current query waveform at a time; no whole-test-set adaptation, query normalization fit, pseudo-label selection or future query access",
+    "accounting": "Log personal wet labels, personal dry labels, any extra unlabeled acquisition, and required signal duration separately. A wet-labeled budget with zero new dry labels is not zero total calibration.",
+    "comparison_limit": "New query starts at block5 rather than block3; recompute all baselines and do not subtract old absolute accuracies from new results."
+  },
+  "stage_a_reference_validation": {
+    "methods": {
+      "B0_fbcca": "Original full-eight-channel FBCCA, zero personal labels",
+      "B1_template_cca": "FBCCA plus personal-template CCA at 12/24/48 labels, including zero blend as validation candidate; not called TRCA",
+      "B2_ensemble_trca": "Author-defined ensemble filter-bank TRCA at 24/48 labels, with source-validation-selected covariance regularization. At12 labels there is only one trial per class, so report not-applicable rather than a fake TRCA fit",
+      "B3_et_fbcca": "Reproduce the wearable paper's electrode-transfer FBCCA, using personal wet support and zero personal dry labels; clearly distinguish prior supervised wet labels"
+    },
+    "implementation_checks": [
+      "Compare scores/predictions to author reference on fixed source-only examples with matching window/filter settings, before computing test results",
+      "Audit actual EEG dry/wet axis, physical target frequencies, support/query isolation and wearing order",
+      "Do not claim exact published paper accuracy reproduction under different sampling, training budgets or participant cohorts"
+    ],
+    "gate_to_stage_b": "On validation users, a frozen choice of personal baseline at48 dry labels must exceed FBCCA at0 labels by at least3 percentage points on the same later query. If not, examine baseline implementation and protocol; do not claim a calibration-efficiency target exists and do not automatically launch the learned-filter sweep. Never use test results to open this gate."
+  },
+  "stage_b_model": {
+    "backbone": "No REVE or foundation-model pretraining",
+    "trainable_part": "A shared low-rank channel projection per fixed frequency filter bank; project8 channels to rank2 or4, with orthonormal rows via QR; no class-specific neural classification head",
+    "scorer": "Fixed FBCCA when personal labels are zero; fixed template/electrode-transfer scorer with personal support when labels are available. Keep each scorer choice common across compared learned variants; implementation verified in stageA.",
+    "rank_candidates": [2, 4],
+    "invariance_guard": "Do not substitute an invertible8x8 channel transform or nonzero channel scaling: unconstrained full-rank CCA is invariant to such transforms. Include source-only PCA projection of the same chosen rank as a nonlearned dimension-reduction control.",
+    "methods": {
+      "L0_same_electrode": "Source-user episodes pair wet support with wet query and dry support with dry query",
+      "L1_cross_electrode": "Same architecture, initialization, records and update count; swap pair routing to wet support/dry query and dry support/wet query",
+      "L2_cross_electrode_noise": "Same as L1, add mild Gaussian query augmentation to the classification objective. No extra consistency term in this contrast, so the change is augmentation only"
+    },
+    "episode": "Use 24 support records per source user/electrode from early blocks; same held-out later source-query records in every variant. Wet and dry recordings are not simultaneous waveform reconstruction targets. Both electrode types are present in source training.",
+    "objective": "Cross-entropy on fixed decoder candidate scores, with a single source-trained score temperature. L2 averages original and augmented query cross-entropy; no query-label access during personal inference.",
+    "noise_candidates_snr_db": [15, 20],
+    "noise_selection": "Validation users only; do not use channel removal by default or tune to final test accuracy",
+    "max_epochs": 45,
+    "updates_per_epoch": 32,
+    "patience": 10,
+    "learning_rate": 0.001,
+    "maximum_fits": 30,
+    "budget_note": "3 variants x2 ranks x5 paired seeds; choose rank per variant on validation only, report the full validation sweep. No hyperparameter search on test users.",
+    "storage": "Reuse current raw/processed data and store artifacts on SSD3 outside Git"
+  },
+  "evaluation": {
+    "primary": "On identical72 later dry-query records per person, compare the source-validation-selected learned method at24 dry labels to the validation-selected conventional baseline at48 dry labels",
+    "secondary": "Compare each method to uncalibrated FBCCA, no-learning PCA of equal rank, same-electrode versus cross-electrode training, and augmentation-only effects; report wet-support transfer separately",
+    "prospective_goal_not_expected_result": "A candidate goal is no more than2 percentage points below the48-label personal reference while halving the label budget, and no more than2 points below0-label FBCCA. A0-label baseline already meeting that target takes precedence over a claimed calibration reduction.",
+    "report": "All five paired-seed results, participant-level paired changes, mean and standard deviation, and required labeled-record counts at a validation-defined target. Do not count repeated appearances of the same person across splits as independent participants.",
+    "uncertainty": "A favorable mean is preliminary; inspect per-person and per-seed variation, and report a participant-cluster bootstrap interval as descriptive uncertainty, not an independent confirmatory clinical or population claim.",
+    "excluded_inputs": ["impedance until axis alignment is independently resolved", "age/gender/questionnaire fields", "test labels in any learning, stopping or calibration-setting selection"],
+    "claims_not_tested": ["shorter physical sensor installation", "arbitrary loose contacts or movement", "new foundation model", "unseen sensor type", "unseen independent dataset"]
+  },
+  "execution_plan": {
+    "now": "Design and report only; no GPU allocation or new training is started by this plan",
+    "later": "StageA on CPU where practical; stageB on one explicitly assigned GPU in bounded tmux with W&B. Set a fresh user-agreed runtime deadline at launch.",
+    "wandb_group_proposed": "calibration_filter_v6",
+    "wandb_runs_created": false
+  },
+  "references": [
+    "https://www.mdpi.com/1424-8220/21/4/1256",
+    "https://pubmed.ncbi.nlm.nih.gov/28436836/",
+    "https://github.com/mnakanishi/TRCA-SSVEP",
+    "https://www.cse.iitk.ac.in/users/piyush/courses/pml_winter16/FnT_dimensionReduction.pdf"
+  ]
+}

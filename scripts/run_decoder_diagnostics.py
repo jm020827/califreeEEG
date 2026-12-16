@@ -28,7 +28,7 @@ from torch import nn
 from torch.utils.data import DataLoader
 
 from cfeg.data.collate import collate_eeg
-from cfeg.data.datasets import EEGProcessedDataset
+from cfeg.data.datasets import EEGProcessedDataset, ssvep_directory
 from cfeg.decoder_diagnostics import (
     OCCIPITAL_IDS,
     EEGNetDecoder,
@@ -369,7 +369,7 @@ def main():
     save_json(args.root / "study.json", metadata)
     dataset = EEGProcessedDataset(
         [
-            Path(os.environ["EEG_DATA_ROOT"]) / "processed" / f"{name}_v1"
+            Path(os.environ["EEG_DATA_ROOT"]) / "processed" / ssvep_directory(name)
             for name in ("wang", "beta")
         ]
     )

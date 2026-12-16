@@ -80,7 +80,7 @@ for asset in "$@"; do
       "$PYTHON" scripts/prepare_dataset.py \
         --dataset wang \
         --raw_dir "$EEG_DATA_ROOT/raw/wang" \
-        --out_dir "$EEG_DATA_ROOT/processed/wang_v1" \
+        --out_dir "$EEG_DATA_ROOT/processed/wang_v2" \
         --config configs/data/wang.yaml
       "$PYTHON" scripts/verify_assets.py --dataset wang --stage processed
       ;;

@@ -1,0 +1,17 @@
+model:
+  backbone:
+    name: spera
+    source_root: ${env:CFEG_SPERA_SOURCE}
+    checkpoint_dir: ${env:CFEG_SPERA_CHECKPOINT}
+    source_revision: f9665265d2e283b8938f10207ff11e40d890e2ad
+    freeze: true
+    allow_random_smoke: false
+  target_sfreq: 200
+  condition_encoder:
+    enabled: false
+  adapter:
+    enabled: true
+    bottleneck_dim: 32
+    dropout: 0.0
+  latent:
+    enabled: false

@@ -1,0 +1,15 @@
+{
+  "name": "califreeEEG_v11_20261215.zip",
+  "bytes": 2730890,
+  "files": 53,
+  "sha256": "881efceeb744c49ea8583ca2d0f11034592419928fd50e24a52f866f6dabb012",
+  "model_files": 17,
+  "original_fits": 51,
+  "compared_tensors": 939,
+  "cli_matching_decisions": {
+    "soft_0": 72,
+    "joint_0": 72,
+    "joint_12": 72,
+    "wet_48": 72
+  }
+}

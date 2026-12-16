@@ -1,0 +1,9 @@
+{
+  "input": "2s, 200 Hz, Zhu order POz PO3 PO4 PO5 PO6 Oz O1 O2. Use PO7 PO8 instead of PO5 PO6 on smaller Nakanishi and Dong headsets.",
+  "fixed_source": "Average five V7 paired_noise models with a signed harmonics input and independently trained bands_only models, trained solely on wearable. Raw logits averaged. No fitting or selection using any external recording.",
+  "branches": {"wang":"wet","beta":"wet","dong2023":"dry","nakanishi2015":"wet"},
+  "phase": "Use corrected official Freq_Phase values for Wang and BETA suppl_info in frequency order. Use nominal pi/2 steps for Nakanishi and Dong where the absolute phase origin should be treated as an assumption. Apply known crop-offset difference of -0.01s for BETA. The band-only control never uses phase.",
+  "conditions": "Trial-local 50Hz regression for all methods. Also measure unmodified FBCCA in Wang on the original 34 participants at old assigned slots and corrected physical slots. A separate new S35 is evaluated on its first import.",
+  "transfer": "Score each single trial without context, then initialize the simple running user template with zero prior and use only earlier confident predictions. Fixed strength 1, confidence 0.9, bandwidth 1 Hz. Blocks grouped in collection order and shuffled within block, without giving the decoder any schedule. No sweep on these data.",
+  "exploratory": true
+}

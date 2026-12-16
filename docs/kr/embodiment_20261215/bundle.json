@@ -1,0 +1,66 @@
+{
+  "name": "califreeEEG_20261215.zip",
+  "sha256": "0ab90b347cc909028241a4be40cb49a9ee0525a0f9f24787ed2d4f7b1214341c",
+  "bytes": 841515,
+  "files": 34,
+  "model_files": 9,
+  "standalone_cli": [
+    "v9_no_prior",
+    "v9_prior_24",
+    "v10_no_prior"
+  ],
+  "check": "One replay per session, uncorrected processed EEG windows. Counts are predictions agreeing with the batch decoder, not correct classifications.",
+  "comparison_only": [
+    "v9_lee"
+  ],
+  "decisions": [
+    {
+      "model": "v9_zhu_dry",
+      "matches": 6984,
+      "n": 6984,
+      "max_score_error": 1.049041748046875e-05
+    },
+    {
+      "model": "v9_zhu_wet",
+      "matches": 6984,
+      "n": 6984,
+      "max_score_error": 1.52587890625e-05
+    },
+    {
+      "model": "v9_beta",
+      "matches": 11200,
+      "n": 11200,
+      "max_score_error": 0.0
+    },
+    {
+      "model": "v9_wang",
+      "matches": 8400,
+      "n": 8400,
+      "max_score_error": 0.0
+    },
+    {
+      "model": "v9_dong2023",
+      "matches": 9440,
+      "n": 9440,
+      "max_score_error": 0.0
+    },
+    {
+      "model": "v9_nakanishi2015",
+      "matches": 1800,
+      "n": 1800,
+      "max_score_error": 0.0
+    },
+    {
+      "model": "v9_lee_low",
+      "matches": 10800,
+      "n": 10800,
+      "max_score_error": 0.0
+    },
+    {
+      "model": "v10_zhu_dry",
+      "matches": 6984,
+      "n": 6984,
+      "max_score_error": 8.58306884765625e-06
+    }
+  ]
+}

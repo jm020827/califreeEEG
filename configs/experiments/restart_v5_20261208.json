@@ -1,0 +1,29 @@
+{
+  "question": "Do small REVE adapters or subject-episodic raw-EEG learning reduce labeled personal calibration and synthetic-noise degradation?",
+  "gpu": {"index": 5, "uuid": "GPU-a818abb2-72c6-c028-c1c5-d827821348c0", "count": 1, "share_busy_gpu": false},
+  "datasets": ["wang", "beta"],
+  "protocol": "Pooled training; subject-disjoint train/validation/test within each dataset; three paired subject-split and initialization seeds",
+  "seeds": [42, 123, 456],
+  "methods": {
+    "R0_reve_linear": "Frozen official REVE features freshly extracted from exactly the same8 posterior channels as raw models; linear readout, clean training",
+    "R1_reve_adapter": "Same seeded linear readout plus zero-initialized external512-64-512 residual adapter, clean training",
+    "R2_reve_noise": "Same external adapter with matched clean+Gaussian/channel supervised losses, no consistency",
+    "R3_reve_noise_consistency": "Same as R2 plus0.05 one-way prediction KL",
+    "B0_raw_supervised": "Compact GroupNorm EEGNet-inspired raw8x400 encoder; conventional supervised noise+consistency training",
+    "B1_raw_episodic": "Identical raw encoder, exposures, initialized weights and noise; additionally0.5 episodic query loss after adapting learned class prototypes with5/10/20/40 support trials from that source user; missing classes retain learned priors"
+  },
+  "training": {"maximum_epochs": 45, "patience": 10, "updates_per_epoch": 32, "batch_trials": 80, "learning_rate": 0.001, "episode": "one source user, one support and one query per40classes", "total_fits": 18},
+  "evaluation": {
+    "checkpoint": "Validation users only; equal-dataset mean accuracy over clean,Gaussian10dB,one-channel corruption; epoch0 is eligible",
+    "heldout_noise": "Pink noise5dB, never used for optimization, statistics, checkpoint or personal-setting selection",
+    "personal_budgets_total_per_user": [0,5,10,20,40,80],
+    "query": "Reserve80 support trials2/class before all evaluations; same remaining query across methods and budgets; synthetic query noise while personal support stays clean",
+    "personal_methods": "no update; supervised trainable-module gradients0/3/10steps; source-prototype shrinkage prior0.5/2/8 selected on validation users only",
+    "references": "Verified FBCCA on exactly the same queries; FBCCA+personal templateCCA at40/80labels, blend selected on validation only; fewer than40 falls back to no calibration; no claim of full TRCA reproduction",
+    "limits": "Previously inspected public cohorts, within-session support/query, balanced support schedule, synthetic rather than contact noise; no new foundation model or guaranteed calibration improvement"
+  },
+  "resources": {"reuse_existing_caches": true, "new_raw_downloads": false, "output_filesystem": "ssd3", "new_study_limit_gb": 8, "minimum_free_gb": 80, "prepare_hours": 2, "job_hours": 6},
+  "cpu_preparation": "If GPU5 is occupied or reserved elsewhere, train the two raw models onCPU first without using any GPU; reuse those checkpoints for later assigned-GPU evaluation. Actual training/evaluation device is recorded separately. Model-level locks prevent duplicate optimization.",
+  "wandb": {"entity": "jm020827", "project": "calibration-free-eeg", "group": "20261208_restart_v5"},
+  "references": ["https://arxiv.org/abs/1703.05175", "https://arxiv.org/abs/1611.08024"]
+}

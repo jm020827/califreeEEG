@@ -1,0 +1,10 @@
+{
+  "status":"Exploratory secondary assay, frozen V9 weights. Zero-label all-record results were already seen. No fit, checkpoint choice or tuning here.",
+  "question":"Does the deployed no-label model preserve the same decoder's accuracy with prior personal labeled EEG? Separate benefit of obtaining a recording from benefit of knowing its target.",
+  "calibration_pool":{"zhu_dry":48,"zhu_wet":48,"wang":80,"beta":80,"dong2023":80,"nakanishi2015":48,"lee":100},
+  "rationale":"Reserve two early 40-target blocks, four early 12-target blocks, or all 100 offline OpenBMI trials. Identical later trials for every method per client, with ten simulated within-block orders except OpenBMI's original recorded order. All budgets are earlier prefixes. Zero prior discards the reserved records.",
+  "conditions":["no prior and frozen","no prior plus streaming","25%, 50%, 100% of known prior plus streaming","100% labeled prior only then frozen","100% prior with labels hidden plus streaming"],
+  "accuracy":"Per-user change to the 100% known prior plus streaming, and to zero prior streaming. Report 95% paired participant bootstrap and share losing over 5pp. Sessions averaged within person. No averaging across heterogeneous datasets.",
+  "timing":"Two seconds of EEG per record, excluding the rest of the trial, setup and instruction time. Label-free prior still requires all of those signals. No future information.",
+  "lee":"Use low bank as a separately marked follow-up to the two reported bank conditions. Do not pool standard and low. Preserve both in the locked evaluation."
+}

@@ -4,7 +4,7 @@ output_dir: ${env:CFEG_EXPERIMENT_ROOT}/20260905/additive_s42
 assets_config: configs/assets.yaml
 data:
   processed_dirs:
-  - ${env:EEG_DATA_ROOT}/processed/wang_v1
+  - ${env:EEG_DATA_ROOT}/processed/wang_v2
   - ${env:EEG_DATA_ROOT}/processed/beta_v1
   split: cross_dataset
   batch_size: 64

@@ -85,7 +85,7 @@ datasets:
     type: moabb_or_manual
     moabb_dataset: Wang2016
     raw_dir: ${paths.data_root}/raw/wang
-    processed_dir: ${paths.data_root}/processed/wang_v1
+    processed_dir: ${paths.data_root}/processed/wang_v2
     target_sfreq: 200
     expected:
       n_subjects: 35

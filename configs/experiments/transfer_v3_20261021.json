@@ -1,0 +1,43 @@
+{
+  "objective": "Reduce labeled per-user calibration while preserving SSVEP decoding under cross-user, cross-device and noisy acquisition shifts",
+  "storage": {"root": "/home/jm020827/califreeEEG-data", "maximum_total_new_gb": 200, "minimum_disk_free_gb": 100, "estimated_raw_gb": 65},
+  "data": {
+    "lee2019_ssvep": "Expand from6 to54 participants;2 labeled offline sessions per participant",
+    "dong2023": "All59 semi-dry-electrode participants,40 frequencies; real device/cohort shift, not a controlled dry-vs-wet causal comparison",
+    "kalunga2016": "All12 participants; active13/17/21Hz only, rest excluded; completely held out from model fitting, normalization and checkpoint selection",
+    "bnci2014_001": "All9 participants; separate motor-imagery benchmark, never relabeled as SSVEP",
+    "existing": ["wang", "beta", "nakanishi2015", "physionet_mi", "mental_arithmetic"]
+  },
+  "hypotheses_not_established_causes": [
+    "Small bounded positive-channel correction cannot overturn a large fraction of historical FBCCA errors",
+    "Random512-to32 projection may discard useful foundation-model information",
+    "Channel-level summaries omit candidate-specific harmonic and phase-stability information",
+    "More source datasets may dilute updates on harder sources; source-risk weighting may help or hurt",
+    "Synthetic Gaussian/channel noise is not equivalent to real electrode-contact or movement artifacts"
+  ],
+  "methods": {
+    "legacy_gate": "Previous channel-shared40->32->1 correction fixed at0.5; comparison control",
+    "spectral_candidate": "Nonlinear candidate-specific harmonic/sideband/stability scorer with no REVE signal",
+    "reve_reduced": "Same candidate scorer but previous32-dimensional REVE projection retained",
+    "reve_candidate": "Candidate-conditioned harmonic attention plus full512-dimensional frozen pretrained REVE features",
+    "reve_clean": "Same full-REVE candidate model, clean-only training; compare against augmented-only to isolate augmentation",
+    "reve_aug_only": "Clean+noisy supervised loss without consistency; compare against reve_candidate to isolate consistency",
+    "reve_groupdro": "Same candidate model with exponential moving source-loss risk reweighting; heuristic group-DRO-style rather than a canonical group-DRO reproduction"
+  },
+  "protocols": {"wb": ["wang", "beta"], "multi": ["wang", "beta", "nakanishi2015", "lee2019_ssvep", "dong2023"]},
+  "evaluation": {
+    "seeds": [42,123,456], "fits_per_stage":42,
+    "split": "Subject-disjoint within each dataset, paired across methods; seeds vary subject splits and initialization",
+    "selection": "Wang+BETA validation users only; best mean accuracy across clean/Gaussian/channel conditions, validation CE as tie-breaker",
+    "test": "All methods predeclared, all held-out tests reported; no test-based model selection",
+    "calibration": "0/1/2 labeled examples per candidate; fixed query across budgets; Lee session1 support/session2 query; support-template CCA fusion weights selected only on source validation users",
+    "limits": "No claim of sensor setup calibration reduction or real-time2s latency (offline zero-phase filtering uses surrounding samples), no formal noninferiority, subject identity across public datasets and REVE pretraining overlap unknown"
+  },
+  "stages": [
+    "pilot: new Dong/Kalunga data with previously downloaded Lee subset, while full Lee collection continues",
+    "expanded: identical predeclared methods after all54 Lee participants have been processed; fresh cache and run names; skip rather than silently reuse subset if full collection fails"
+  ],
+  "execution": {"gpu":6,"maximum_gpu_count":1,"tmux":"cfeg-transfer-v3-gpu6","prepare_hours":4,"job_hours":12,"wandb_entity":"jm020827","wandb_project":"calibration-free-eeg"},
+  "SPERA": "Official repository still does not distribute pretrained weights at preparation time; do not silently use random or scratch SPERA",
+  "sources": ["https://github.com/sees4321/SPERA_EEG", "https://doi.org/10.5524/100542", "https://zenodo.org/records/18847318", "https://zenodo.org/records/2392979", "https://bnci-horizon-2020.eu/database/data-sets"]
+}

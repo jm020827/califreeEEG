@@ -1,0 +1,9 @@
+{
+  "status":"Exploratory response to V9 weakness for synthetic per-window reference phase jitter. No selection on the held-out Zhu users. Do not replace the prespecified V9 numbers.",
+  "source":"Identical four non-Zhu training and validation labs, seeds, source clients and candidate counts as V9 excluding Zhu. No use of Lee. A single ceiling of 25 epochs and 80 steps per epoch with early stopping on source validation.",
+  "new_inputs":"In addition to signed response similarity use channel quadratures rotated relative to that harmonic's mean scalp phasor. A shared absolute phase rotation cancels. Supply a per-harmonic consistency estimate from earlier accepted responses corrected for effective weight, global across targets. No per-target count inputs.",
+  "conditions":["signed_clean","signed_jitter","signed_noise","signed_both","dual_clean","dual_both","relative_only"],
+  "ablation":"Cross training perturbations at fixed signed architecture and add the timing-invariant representation at fixed perturbations. Relative-only removes the timed channel. Same minibatch schedule and seeds. Each epoch samples one of clean, jitter, noise, both according to condition. Gaussian source SNR drawn from [0,15] dB per trial. Jitter drawn independently inside a random per-person +/-[5,50] ms range. Timing rotation does not shift the measured spectrum.",
+  "control":"All checkpoints selected by the same macro source validation score across clean, Gaussian, jitter, and both, independent of training perturbations. V9 is also retained using its original clean selection. The two models have different widths and this is not an equal-parameter comparison.",
+  "endpoint":"Zhu dry 97 held-out clients, same 72 trials, no prior data, 10 simulated orders, 3-seed equal logit means. Clean, original uncleaned, pink 5dB, one bad channel, fixed and varying phase offsets. Contrast with V9 and FBCCA. No changes to locked Lee results."
+}

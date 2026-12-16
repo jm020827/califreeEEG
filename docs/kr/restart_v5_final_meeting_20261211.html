@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="개인 보정의 판단 기준과 기존 실험의 종료 범위를 논의하고 후속 비교 조건을 정리한 회의록 초안이다.">
+<title>개인 보정 감소 실험 마무리 회의록 초안</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f6f8;--card:#fff;--ink:#18212c;--muted:#586575;--line:#dce3ea;--accent:#4169a1;--soft:#eaf1f9;--warn:#fff4dc;--warnline:#d7a63a;font-family:Inter,"Noto Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media(prefers-color-scheme:dark){:root{--bg:#11161c;--card:#1a222b;--ink:#e9eef4;--muted:#aab6c3;--line:#354250;--accent:#a8c7f1;--soft:#202f40;--warn:#342b18;--warnline:#987629}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);line-height:1.7}main{max-width:960px;margin:0 auto;padding:42px 22px 72px}header{padding:34px 38px;border-radius:22px;background:linear-gradient(135deg,#203c62,#4777a9);color:#fff;box-shadow:0 14px 36px #203c6222}.eyebrow{font-size:13px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;opacity:.85}h1{font-size:clamp(28px,5vw,44px);line-height:1.2;margin:14px 0}header p{margin:0;color:#e4edf8;font-size:16px}.date{display:inline-block;margin-top:23px;padding:6px 11px;border:1px solid #ffffff66;border-radius:999px;font-size:13px;font-weight:700}section{margin-top:28px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 5px 18px #15283b0b}h2{font-size:22px;margin:0 0 14px}h3{font-size:17px;margin:0 0 8px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat strong{display:block;font-size:28px;color:var(--accent);line-height:1.25;margin-bottom:8px}.stat p,.muted{margin:0;color:var(--muted);font-size:14px}.callout{border-left:4px solid var(--warnline);background:var(--warn);padding:16px 18px;border-radius:8px}.callout p{margin:0}.results{display:grid;grid-template-columns:1fr 1fr;gap:14px}.metric{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line)}.metric:last-child{border:0}.metric b{font-size:19px;white-space:nowrap}.metric span{color:var(--muted)}.minutes{font-size:15px}.minutes p{margin:0}.tag{display:inline-block;padding:4px 9px;border-radius:999px;background:var(--soft);color:var(--accent);font-size:12px;font-weight:750;margin-bottom:12px}footer{margin-top:28px;color:var(--muted);font-size:13px}a{color:var(--accent)}@media(max-width:680px){main{padding:20px 14px 44px}header{padding:26px 23px;border-radius:16px}.stats,.results{grid-template-columns:1fr}.card{padding:20px}.metric{align-items:flex-start}.metric b{font-size:17px}}
+</style>
+</head>
+<body><main>
+<header>
+<div class="eyebrow">califreeEEG / 회의록 초안</div>
+<h1>개인 보정 감소 실험 마무리 회의록</h1>
+<span class="date">2026년 12월 11일</span>
+</header>
+<section class="card minutes"><p>팀원들과 그동안의 실험 결과를 검토하고 개인별 보정 자료를 줄였다고 판단할 수 있는 기준을 논의하였다. 일부 조건에서 정확도가 올랐더라도 보정 자료를 충분히 제공했을 때의 성능과 직접 비교하지 않으면 연구 목표를 달성했다고 보기 어렵다는 데 의견을 모았다. 이에 기존 모델의 추가 학습은 이 단계에서 마무리하고, 최종 보고서에는 확인한 결과와 판단을 유보한 부분을 구분하여 적기로 하였다. 후속 실험에서는 같은 사람이 수행한 동일한 과제로 평가하되, 사전에 제공하는 정답 기록의 수만 달리하여 보정의 효과를 먼저 확인하기로 하였다. 또한 이전에 수집한 습식 전극 기록을 사용하는 경우에도 개인 자료를 사용한 것으로 집계하기로 하였다.</p></section>
+<details style="margin-top:26px">
+<summary style="cursor:pointer;color:var(--accent)">회의 참고 자료 보기</summary>
+<section class="stats" aria-label="핵심 요약">
+<div class="card stat"><strong>27건 완료</strong><p>모델 비교 18건과 실제 전극 조건 비교 9건</p></div>
+<div class="card stat"><strong>보정 감소 미입증</strong><p>이번 학습 모델은 기준 FBCCA 성능을 유지하지 못했다</p></div>
+<div class="card stat"><strong>추가 학습 없음</strong><p>현재 단계의 결과를 정리하고 실험을 마무리한다</p></div>
+</section>
+
+<section>
+<h2>결과 요약</h2>
+<div class="results">
+<div class="card"><span class="tag">BETA 새 피험자 평가</span>
+<div class="metric"><span>소형 EEG 모델</span><b>41.95%</b></div>
+<div class="metric"><span>FBCCA 비학습 기준</span><b>76.73%</b></div>
+<p class="muted">Wang과 BETA를 혼합해 학습한 설정의 결과다.</p></div>
+<div class="card"><span class="tag">실제 건식 전극 자료</span>
+<div class="metric"><span>전극 조건 입력 모델</span><b>37.39%</b></div>
+<div class="metric"><span>FBCCA 비학습 기준</span><b>66.51%</b></div>
+<p class="muted">조건 정보 입력으로 소폭 개선됐지만 기준 해독기보다 낮았다.</p></div>
+<div class="card"><span class="tag">개인 정답 기록 수 비교</span>
+<div class="metric"><span>기록 0개</span><b>37.10%</b></div>
+<div class="metric"><span>기록 24개</span><b>38.26%</b></div>
+<p class="muted">정확도는 소폭 올랐으나 기존 성능을 유지하는 보정 감소는 확인하지 못했다.</p></div>
+<div class="card"><span class="tag">해석 범위</span>
+<h3>현재 설정에 한정된 결론</h3>
+<p class="muted">이 결과만으로 REVE 전체나 모든 개인 적응 방법이 효과 없다고 결론 내릴 수는 없다. 건식과 습식 기록은 같은 순간에 측정된 신호 쌍이 아니며, 임피던스 순서에도 문서상 불확실성이 남아 있다.</p></div>
+</div>
+<p class="muted" style="margin:12px 2px 0">평가 자료와 후보 수가 다른 결과는 서로 직접 비교하지 않는다.</p>
+</section>
+
+
+</details>
+<footer>당시 연구 기록을 토대로 정리한 초안입니다. <a href="index.html">연구 자료 목록</a></footer>
+</main></body></html>

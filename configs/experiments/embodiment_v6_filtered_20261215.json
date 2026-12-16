@@ -1,0 +1,11 @@
+{
+  "role": "Exploratory implementation of the proposed low-rank filter after the line correction. The original uncorrected five gates failed. No uncorrected filter sweep.",
+  "conditions": ["same", "cross", "cross_noise"],
+  "gate": "The line-corrected 48-trial classical method has to exceed uncalibrated FBCCA on validation by 3pp. Require all 5 historic and all 5 new disjoint split gates to pass.",
+  "split_change": "Use the new five non-overlapping test folds so all 97 eligible users are measured once. One training seed per fold. No duplicate person as an independent measurement.",
+  "objective": "For each source person use both types of query. In same, use a 24-trial template from the query electrode, in cross swap it to the other electrode of the same person. Cross_noise averages the cross loss and loss on fixed 15dB Gaussian noise. The source labels are never used in evaluation. 32 matched batches of 64 queries with replacement per epoch.",
+  "projection": "Per filter bank QR with rank 2 or 4. Start at source PCA. Score 12/24/48 via the same 4-band least-squares plus reference correlation formula, weights b^-2+.25 for dry and b^-1.75+.25 for wet, both routes. For 0 use original five-bank FBCCA with projection; fifth bank remains at source PCA as it is outside the 4-band loss. Same-rank PCA and all-channel controls.",
+  "optimizer": "Adam 0.001; source-trained score inverse temperature initialized at 10; 45 epochs, patience 10 by validation 24 dry then lower cross-entropy. 30 fits. Choose rank and variant by validation only.",
+  "primary": "Dry with 24 prior labeled dry vs original 8-channel conventional method with 48 after line correction. Report zero, matching rank PCA and all routes. Re-use of inspected data, CPU only.",
+  "reference": "configs/experiments/calibration_filter_v6_plan_20261208.json"
+}

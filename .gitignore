@@ -11,6 +11,9 @@ runs/*
 wandb/*
 artifacts/*
 .local/*
+# Experiment recipes are source configuration, not generated experiment artifacts.
+!configs/experiments/
+!configs/experiments/*.json
 **/wandb/
 **/lightning_logs/
 **/runs/

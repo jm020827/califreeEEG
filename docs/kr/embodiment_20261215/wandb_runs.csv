@@ -1,0 +1,271 @@
+path,job,id,url,state,name
+classic,reference,jcgn0lqz,https://wandb.ai/jm020827/calibration-free-eeg/runs/jcgn0lqz,finished,"V7-A | FBCCA, template, ensemble TRCA, electrode transfer"
+line/classic,reference,l0mzg14o,https://wandb.ai/jm020827/calibration-free-eeg/runs/l0mzg14o,finished,"50Hz removed | V7-A | FBCCA, template, ensemble TRCA, electrode transfer"
+line/context,personal,dquyrhgb,https://wandb.ai/jm020827/calibration-free-eeg/runs/dquyrhgb,finished,50Hz removed | V7-C | shared response prior and 0-48 context sweep
+line/external,external,wtwp4jbp,https://wandb.ai/jm020827/calibration-free-eeg/runs/wtwp4jbp,finished,50Hz removed | V7 | frozen transfer to four external datasets
+line/filter,filter-summary,09yvea00,https://wandb.ai/jm020827/calibration-free-eeg/runs/09yvea00,finished,50Hz removed | V6 corrected | rank and route on validation
+line/filter/cross_noise_r2/f0,filter,kzod8q1n,https://wandb.ai/jm020827/calibration-free-eeg/runs/kzod8q1n,finished,50Hz removed | V6 corrected | cross_noise rank2 fold0
+line/filter/cross_noise_r2/f1,filter,brcswcxn,https://wandb.ai/jm020827/calibration-free-eeg/runs/brcswcxn,finished,50Hz removed | V6 corrected | cross_noise rank2 fold1
+line/filter/cross_noise_r2/f2,filter,bodjf8lz,https://wandb.ai/jm020827/calibration-free-eeg/runs/bodjf8lz,finished,50Hz removed | V6 corrected | cross_noise rank2 fold2
+line/filter/cross_noise_r2/f3,filter,pithyz3x,https://wandb.ai/jm020827/calibration-free-eeg/runs/pithyz3x,finished,50Hz removed | V6 corrected | cross_noise rank2 fold3
+line/filter/cross_noise_r2/f4,filter,hiuyasga,https://wandb.ai/jm020827/calibration-free-eeg/runs/hiuyasga,finished,50Hz removed | V6 corrected | cross_noise rank2 fold4
+line/filter/cross_noise_r4/f0,filter,7w0ck3j3,https://wandb.ai/jm020827/calibration-free-eeg/runs/7w0ck3j3,finished,50Hz removed | V6 corrected | cross_noise rank4 fold0
+line/filter/cross_noise_r4/f1,filter,yewqq166,https://wandb.ai/jm020827/calibration-free-eeg/runs/yewqq166,finished,50Hz removed | V6 corrected | cross_noise rank4 fold1
+line/filter/cross_noise_r4/f2,filter,1wg9f8hn,https://wandb.ai/jm020827/calibration-free-eeg/runs/1wg9f8hn,finished,50Hz removed | V6 corrected | cross_noise rank4 fold2
+line/filter/cross_noise_r4/f3,filter,2rw41jie,https://wandb.ai/jm020827/calibration-free-eeg/runs/2rw41jie,finished,50Hz removed | V6 corrected | cross_noise rank4 fold3
+line/filter/cross_noise_r4/f4,filter,6t4pg4ep,https://wandb.ai/jm020827/calibration-free-eeg/runs/6t4pg4ep,finished,50Hz removed | V6 corrected | cross_noise rank4 fold4
+line/filter/cross_r2/f0,filter,vqpl8ucd,https://wandb.ai/jm020827/calibration-free-eeg/runs/vqpl8ucd,finished,50Hz removed | V6 corrected | cross rank2 fold0
+line/filter/cross_r2/f1,filter,3kq2nl9r,https://wandb.ai/jm020827/calibration-free-eeg/runs/3kq2nl9r,finished,50Hz removed | V6 corrected | cross rank2 fold1
+line/filter/cross_r2/f2,filter,i9ad7mjf,https://wandb.ai/jm020827/calibration-free-eeg/runs/i9ad7mjf,finished,50Hz removed | V6 corrected | cross rank2 fold2
+line/filter/cross_r2/f3,filter,elvqai5u,https://wandb.ai/jm020827/calibration-free-eeg/runs/elvqai5u,finished,50Hz removed | V6 corrected | cross rank2 fold3
+line/filter/cross_r2/f4,filter,0xqu5xnz,https://wandb.ai/jm020827/calibration-free-eeg/runs/0xqu5xnz,finished,50Hz removed | V6 corrected | cross rank2 fold4
+line/filter/cross_r4/f0,filter,gohnbn0j,https://wandb.ai/jm020827/calibration-free-eeg/runs/gohnbn0j,finished,50Hz removed | V6 corrected | cross rank4 fold0
+line/filter/cross_r4/f1,filter,zxo7y8r6,https://wandb.ai/jm020827/calibration-free-eeg/runs/zxo7y8r6,finished,50Hz removed | V6 corrected | cross rank4 fold1
+line/filter/cross_r4/f2,filter,44vfd22f,https://wandb.ai/jm020827/calibration-free-eeg/runs/44vfd22f,finished,50Hz removed | V6 corrected | cross rank4 fold2
+line/filter/cross_r4/f3,filter,3oc2qt78,https://wandb.ai/jm020827/calibration-free-eeg/runs/3oc2qt78,finished,50Hz removed | V6 corrected | cross rank4 fold3
+line/filter/cross_r4/f4,filter,3leh3cyc,https://wandb.ai/jm020827/calibration-free-eeg/runs/3leh3cyc,finished,50Hz removed | V6 corrected | cross rank4 fold4
+line/filter/same_r2/f0,filter,en11ssk5,https://wandb.ai/jm020827/calibration-free-eeg/runs/en11ssk5,finished,50Hz removed | V6 corrected | same rank2 fold0
+line/filter/same_r2/f1,filter,uwc4l75q,https://wandb.ai/jm020827/calibration-free-eeg/runs/uwc4l75q,finished,50Hz removed | V6 corrected | same rank2 fold1
+line/filter/same_r2/f2,filter,un7i4o1e,https://wandb.ai/jm020827/calibration-free-eeg/runs/un7i4o1e,finished,50Hz removed | V6 corrected | same rank2 fold2
+line/filter/same_r2/f3,filter,n75nfab3,https://wandb.ai/jm020827/calibration-free-eeg/runs/n75nfab3,finished,50Hz removed | V6 corrected | same rank2 fold3
+line/filter/same_r2/f4,filter,6hbfy431,https://wandb.ai/jm020827/calibration-free-eeg/runs/6hbfy431,finished,50Hz removed | V6 corrected | same rank2 fold4
+line/filter/same_r4/f0,filter,ys7k87w7,https://wandb.ai/jm020827/calibration-free-eeg/runs/ys7k87w7,finished,50Hz removed | V6 corrected | same rank4 fold0
+line/filter/same_r4/f1,filter,kbwqrcy5,https://wandb.ai/jm020827/calibration-free-eeg/runs/kbwqrcy5,finished,50Hz removed | V6 corrected | same rank4 fold1
+line/filter/same_r4/f2,filter,5s59arvw,https://wandb.ai/jm020827/calibration-free-eeg/runs/5s59arvw,finished,50Hz removed | V6 corrected | same rank4 fold2
+line/filter/same_r4/f3,filter,sxwff29j,https://wandb.ai/jm020827/calibration-free-eeg/runs/sxwff29j,finished,50Hz removed | V6 corrected | same rank4 fold3
+line/filter/same_r4/f4,filter,u4tpdtcx,https://wandb.ai/jm020827/calibration-free-eeg/runs/u4tpdtcx,finished,50Hz removed | V6 corrected | same rank4 fold4
+line/generalization/cost/beta,calibration-cost,lh2c7n2u,https://wandb.ai/jm020827/calibration-free-eeg/runs/lh2c7n2u,finished,50Hz removed | V9 | cost at identical query times | beta
+line/generalization/cost/dong2023,calibration-cost,t0wgip2x,https://wandb.ai/jm020827/calibration-free-eeg/runs/t0wgip2x,finished,50Hz removed | V9 | cost at identical query times | dong2023
+line/generalization/cost/lee,calibration-cost,zxl2v8lv,https://wandb.ai/jm020827/calibration-free-eeg/runs/zxl2v8lv,finished,50Hz removed | V9 | cost at identical query times | lee
+line/generalization/cost/nakanishi2015,calibration-cost,3pogpmpr,https://wandb.ai/jm020827/calibration-free-eeg/runs/3pogpmpr,finished,50Hz removed | V9 | cost at identical query times | nakanishi2015
+line/generalization/cost/wang,calibration-cost,ca9l0rja,https://wandb.ai/jm020827/calibration-free-eeg/runs/ca9l0rja,finished,50Hz removed | V9 | cost at identical query times | wang
+line/generalization/cost/zhu_dry,calibration-cost,r6ba9m2i,https://wandb.ai/jm020827/calibration-free-eeg/runs/r6ba9m2i,finished,50Hz removed | V9 | cost at identical query times | zhu_dry
+line/generalization/cost/zhu_wet,calibration-cost,b9x71s6z,https://wandb.ai/jm020827/calibration-free-eeg/runs/b9x71s6z,finished,50Hz removed | V9 | cost at identical query times | zhu_wet
+line/generalization/episodic/cost,episodic-exposure,xdt3raxa,https://wandb.ai/jm020827/calibration-free-eeg/runs/xdt3raxa,finished,50Hz removed | V11 | hidden vs known earlier stimuli
+line/generalization/episodic/evaluated/dry,episodic-evaluation,q3lrvq9p,https://wandb.ai/jm020827/calibration-free-eeg/runs/q3lrvq9p,finished,50Hz removed | V11 | paired evaluation dry
+line/generalization/episodic/evaluated/hard,episodic-evaluation,y5mgz0qv,https://wandb.ai/jm020827/calibration-free-eeg/runs/y5mgz0qv,finished,50Hz removed | V11 | paired evaluation hard
+line/generalization/episodic/evaluated/joint,episodic-evaluation,oxc9k85z,https://wandb.ai/jm020827/calibration-free-eeg/runs/oxc9k85z,finished,50Hz removed | V11 | paired evaluation joint
+line/generalization/episodic/evaluated/soft,episodic-evaluation,aykyj3zu,https://wandb.ai/jm020827/calibration-free-eeg/runs/aykyj3zu,finished,50Hz removed | V11 | paired evaluation soft
+line/generalization/episodic/evaluated/wet,episodic-evaluation,lxhetxcp,https://wandb.ai/jm020827/calibration-free-eeg/runs/lxhetxcp,finished,50Hz removed | V11 | paired evaluation wet
+line/generalization/episodic/models/dry/s123/fold0,episodic-device,3c7r26u2,https://wandb.ai/jm020827/calibration-free-eeg/runs/3c7r26u2,finished,50Hz removed | V11 | dry 123 fold 0
+line/generalization/episodic/models/dry/s123/fold1,episodic-device,15akxqvu,https://wandb.ai/jm020827/calibration-free-eeg/runs/15akxqvu,finished,50Hz removed | V11 | dry 123 fold 1
+line/generalization/episodic/models/dry/s123/fold2,episodic-device,owr7w29k,https://wandb.ai/jm020827/calibration-free-eeg/runs/owr7w29k,finished,50Hz removed | V11 | dry 123 fold 2
+line/generalization/episodic/models/dry/s123/fold3,episodic-device,medwwiy9,https://wandb.ai/jm020827/calibration-free-eeg/runs/medwwiy9,finished,50Hz removed | V11 | dry 123 fold 3
+line/generalization/episodic/models/dry/s123/fold4,episodic-device,t6xpv53c,https://wandb.ai/jm020827/calibration-free-eeg/runs/t6xpv53c,finished,50Hz removed | V11 | dry 123 fold 4
+line/generalization/episodic/models/dry/s42/fold0,episodic-device,w2p2kvou,https://wandb.ai/jm020827/calibration-free-eeg/runs/w2p2kvou,finished,50Hz removed | V11 | dry 42 fold 0
+line/generalization/episodic/models/dry/s42/fold1,episodic-device,zhzveax5,https://wandb.ai/jm020827/calibration-free-eeg/runs/zhzveax5,finished,50Hz removed | V11 | dry 42 fold 1
+line/generalization/episodic/models/dry/s42/fold2,episodic-device,uzohfdov,https://wandb.ai/jm020827/calibration-free-eeg/runs/uzohfdov,finished,50Hz removed | V11 | dry 42 fold 2
+line/generalization/episodic/models/dry/s42/fold3,episodic-device,d1cgn6a9,https://wandb.ai/jm020827/calibration-free-eeg/runs/d1cgn6a9,finished,50Hz removed | V11 | dry 42 fold 3
+line/generalization/episodic/models/dry/s42/fold4,episodic-device,ov2bhvg5,https://wandb.ai/jm020827/calibration-free-eeg/runs/ov2bhvg5,finished,50Hz removed | V11 | dry 42 fold 4
+line/generalization/episodic/models/dry/s456/fold0,episodic-device,gjx050uj,https://wandb.ai/jm020827/calibration-free-eeg/runs/gjx050uj,finished,50Hz removed | V11 | dry 456 fold 0
+line/generalization/episodic/models/dry/s456/fold1,episodic-device,xzz6t6ze,https://wandb.ai/jm020827/calibration-free-eeg/runs/xzz6t6ze,finished,50Hz removed | V11 | dry 456 fold 1
+line/generalization/episodic/models/dry/s456/fold2,episodic-device,1tsl9yuw,https://wandb.ai/jm020827/calibration-free-eeg/runs/1tsl9yuw,finished,50Hz removed | V11 | dry 456 fold 2
+line/generalization/episodic/models/dry/s456/fold3,episodic-device,dlp6npkh,https://wandb.ai/jm020827/calibration-free-eeg/runs/dlp6npkh,finished,50Hz removed | V11 | dry 456 fold 3
+line/generalization/episodic/models/dry/s456/fold4,episodic-device,odh1t5am,https://wandb.ai/jm020827/calibration-free-eeg/runs/odh1t5am,finished,50Hz removed | V11 | dry 456 fold 4
+line/generalization/episodic/models/hard/s123/external,episodic-source,apontv1v,https://wandb.ai/jm020827/calibration-free-eeg/runs/apontv1v,finished,50Hz removed | V11 | hard 123 exclude Zhu
+line/generalization/episodic/models/hard/s42/external,episodic-source,3879cgr1,https://wandb.ai/jm020827/calibration-free-eeg/runs/3879cgr1,finished,50Hz removed | V11 | hard 42 exclude Zhu
+line/generalization/episodic/models/hard/s456/external,episodic-source,aune9fn3,https://wandb.ai/jm020827/calibration-free-eeg/runs/aune9fn3,finished,50Hz removed | V11 | hard 456 exclude Zhu
+line/generalization/episodic/models/joint/s123/fold0,episodic-device,83vssvo9,https://wandb.ai/jm020827/calibration-free-eeg/runs/83vssvo9,finished,50Hz removed | V11 | joint 123 fold 0
+line/generalization/episodic/models/joint/s123/fold1,episodic-device,bbu8ycny,https://wandb.ai/jm020827/calibration-free-eeg/runs/bbu8ycny,finished,50Hz removed | V11 | joint 123 fold 1
+line/generalization/episodic/models/joint/s123/fold2,episodic-device,4dymglbg,https://wandb.ai/jm020827/calibration-free-eeg/runs/4dymglbg,finished,50Hz removed | V11 | joint 123 fold 2
+line/generalization/episodic/models/joint/s123/fold3,episodic-device,pajwgtb5,https://wandb.ai/jm020827/calibration-free-eeg/runs/pajwgtb5,finished,50Hz removed | V11 | joint 123 fold 3
+line/generalization/episodic/models/joint/s123/fold4,episodic-device,7x0hj90t,https://wandb.ai/jm020827/calibration-free-eeg/runs/7x0hj90t,finished,50Hz removed | V11 | joint 123 fold 4
+line/generalization/episodic/models/joint/s42/fold0,episodic-device,rrqyexi8,https://wandb.ai/jm020827/calibration-free-eeg/runs/rrqyexi8,finished,50Hz removed | V11 | joint 42 fold 0
+line/generalization/episodic/models/joint/s42/fold1,episodic-device,mnkz7ens,https://wandb.ai/jm020827/calibration-free-eeg/runs/mnkz7ens,finished,50Hz removed | V11 | joint 42 fold 1
+line/generalization/episodic/models/joint/s42/fold2,episodic-device,ywfl6lar,https://wandb.ai/jm020827/calibration-free-eeg/runs/ywfl6lar,finished,50Hz removed | V11 | joint 42 fold 2
+line/generalization/episodic/models/joint/s42/fold3,episodic-device,p06p1gkj,https://wandb.ai/jm020827/calibration-free-eeg/runs/p06p1gkj,finished,50Hz removed | V11 | joint 42 fold 3
+line/generalization/episodic/models/joint/s42/fold4,episodic-device,4fd8x7ju,https://wandb.ai/jm020827/calibration-free-eeg/runs/4fd8x7ju,finished,50Hz removed | V11 | joint 42 fold 4
+line/generalization/episodic/models/joint/s456/fold0,episodic-device,ckm5vk1q,https://wandb.ai/jm020827/calibration-free-eeg/runs/ckm5vk1q,finished,50Hz removed | V11 | joint 456 fold 0
+line/generalization/episodic/models/joint/s456/fold1,episodic-device,92kf08g5,https://wandb.ai/jm020827/calibration-free-eeg/runs/92kf08g5,finished,50Hz removed | V11 | joint 456 fold 1
+line/generalization/episodic/models/joint/s456/fold2,episodic-device,u2a9744l,https://wandb.ai/jm020827/calibration-free-eeg/runs/u2a9744l,finished,50Hz removed | V11 | joint 456 fold 2
+line/generalization/episodic/models/joint/s456/fold3,episodic-device,u1pl0mot,https://wandb.ai/jm020827/calibration-free-eeg/runs/u1pl0mot,finished,50Hz removed | V11 | joint 456 fold 3
+line/generalization/episodic/models/joint/s456/fold4,episodic-device,rtkvfyl2,https://wandb.ai/jm020827/calibration-free-eeg/runs/rtkvfyl2,finished,50Hz removed | V11 | joint 456 fold 4
+line/generalization/episodic/models/soft/s123/external,episodic-source,jo6djqxu,https://wandb.ai/jm020827/calibration-free-eeg/runs/jo6djqxu,finished,50Hz removed | V11 | soft 123 exclude Zhu
+line/generalization/episodic/models/soft/s42/external,episodic-source,tfq7xzg8,https://wandb.ai/jm020827/calibration-free-eeg/runs/tfq7xzg8,finished,50Hz removed | V11 | soft 42 exclude Zhu
+line/generalization/episodic/models/soft/s456/external,episodic-source,09h85qxn,https://wandb.ai/jm020827/calibration-free-eeg/runs/09h85qxn,finished,50Hz removed | V11 | soft 456 exclude Zhu
+line/generalization/episodic/models/wet/s123/fold0,episodic-device,ci54z4vc,https://wandb.ai/jm020827/calibration-free-eeg/runs/ci54z4vc,finished,50Hz removed | V11 | wet 123 fold 0
+line/generalization/episodic/models/wet/s123/fold1,episodic-device,ffxrenx9,https://wandb.ai/jm020827/calibration-free-eeg/runs/ffxrenx9,finished,50Hz removed | V11 | wet 123 fold 1
+line/generalization/episodic/models/wet/s123/fold2,episodic-device,naub3cja,https://wandb.ai/jm020827/calibration-free-eeg/runs/naub3cja,finished,50Hz removed | V11 | wet 123 fold 2
+line/generalization/episodic/models/wet/s123/fold3,episodic-device,jsbo0nlr,https://wandb.ai/jm020827/calibration-free-eeg/runs/jsbo0nlr,finished,50Hz removed | V11 | wet 123 fold 3
+line/generalization/episodic/models/wet/s123/fold4,episodic-device,qgwygvm9,https://wandb.ai/jm020827/calibration-free-eeg/runs/qgwygvm9,finished,50Hz removed | V11 | wet 123 fold 4
+line/generalization/episodic/models/wet/s42/fold0,episodic-device,gam3h2gw,https://wandb.ai/jm020827/calibration-free-eeg/runs/gam3h2gw,finished,50Hz removed | V11 | wet 42 fold 0
+line/generalization/episodic/models/wet/s42/fold1,episodic-device,htle7nn0,https://wandb.ai/jm020827/calibration-free-eeg/runs/htle7nn0,finished,50Hz removed | V11 | wet 42 fold 1
+line/generalization/episodic/models/wet/s42/fold2,episodic-device,e32s8cay,https://wandb.ai/jm020827/calibration-free-eeg/runs/e32s8cay,finished,50Hz removed | V11 | wet 42 fold 2
+line/generalization/episodic/models/wet/s42/fold3,episodic-device,wtrmalp7,https://wandb.ai/jm020827/calibration-free-eeg/runs/wtrmalp7,finished,50Hz removed | V11 | wet 42 fold 3
+line/generalization/episodic/models/wet/s42/fold4,episodic-device,vwdpvtmy,https://wandb.ai/jm020827/calibration-free-eeg/runs/vwdpvtmy,finished,50Hz removed | V11 | wet 42 fold 4
+line/generalization/episodic/models/wet/s456/fold0,episodic-device,1xl3lee6,https://wandb.ai/jm020827/calibration-free-eeg/runs/1xl3lee6,finished,50Hz removed | V11 | wet 456 fold 0
+line/generalization/episodic/models/wet/s456/fold1,episodic-device,gr1k2phe,https://wandb.ai/jm020827/calibration-free-eeg/runs/gr1k2phe,finished,50Hz removed | V11 | wet 456 fold 1
+line/generalization/episodic/models/wet/s456/fold2,episodic-device,s71xhnrz,https://wandb.ai/jm020827/calibration-free-eeg/runs/s71xhnrz,finished,50Hz removed | V11 | wet 456 fold 2
+line/generalization/episodic/models/wet/s456/fold3,episodic-device,ogqehzry,https://wandb.ai/jm020827/calibration-free-eeg/runs/ogqehzry,finished,50Hz removed | V11 | wet 456 fold 3
+line/generalization/episodic/models/wet/s456/fold4,episodic-device,ss2rzkqy,https://wandb.ai/jm020827/calibration-free-eeg/runs/ss2rzkqy,finished,50Hz removed | V11 | wet 456 fold 4
+line/generalization/episodic/summary,episodic-summary,s5aumopo,https://wandb.ai/jm020827/calibration-free-eeg/runs/s5aumopo,finished,50Hz removed | V11 | calibration cost across devices
+line/generalization/evaluated/beta,held-out-inference,sljz4cc2,https://wandb.ai/jm020827/calibration-free-eeg/runs/sljz4cc2,finished,50Hz removed | V9 | unseen study beta | 3 seeds x 10 orders
+line/generalization/evaluated/dong2023,held-out-inference,pdumnx50,https://wandb.ai/jm020827/calibration-free-eeg/runs/pdumnx50,finished,50Hz removed | V9 | unseen study dong2023 | 3 seeds x 10 orders
+line/generalization/evaluated/nakanishi2015,held-out-inference,mwuk7tz4,https://wandb.ai/jm020827/calibration-free-eeg/runs/mwuk7tz4,finished,50Hz removed | V9 | unseen study nakanishi2015 | 3 seeds x 10 orders
+line/generalization/evaluated/wang,held-out-inference,tqr9a3b1,https://wandb.ai/jm020827/calibration-free-eeg/runs/tqr9a3b1,finished,50Hz removed | V9 | unseen study wang | 3 seeds x 10 orders
+line/generalization/evaluated/zhu,held-out-inference,nm5hoxv1,https://wandb.ai/jm020827/calibration-free-eeg/runs/nm5hoxv1,finished,50Hz removed | V9 | unseen study zhu | 3 seeds x 10 orders
+line/generalization/incremental/beta,incremental,1i0p5s4m,https://wandb.ai/jm020827/calibration-free-eeg/runs/1i0p5s4m,finished,50Hz removed | V9 | one window at a time | beta
+line/generalization/incremental/dong2023,incremental,y4j6vgbi,https://wandb.ai/jm020827/calibration-free-eeg/runs/y4j6vgbi,finished,50Hz removed | V9 | one window at a time | dong2023
+line/generalization/incremental/nakanishi2015,incremental,pwd4okh4,https://wandb.ai/jm020827/calibration-free-eeg/runs/pwd4okh4,finished,50Hz removed | V9 | one window at a time | nakanishi2015
+line/generalization/incremental/wang,incremental,ltpymwi7,https://wandb.ai/jm020827/calibration-free-eeg/runs/ltpymwi7,finished,50Hz removed | V9 | one window at a time | wang
+line/generalization/incremental/zhu,incremental,iat7vvb9,https://wandb.ai/jm020827/calibration-free-eeg/runs/iat7vvb9,finished,50Hz removed | V9 | one window at a time | zhu
+line/generalization/models/beta/s123,held-out-training,8m9vvven,https://wandb.ai/jm020827/calibration-free-eeg/runs/8m9vvven,finished,50Hz removed | V9 | exclude beta s123
+line/generalization/models/beta/s42,held-out-training,klh4qobe,https://wandb.ai/jm020827/calibration-free-eeg/runs/klh4qobe,finished,50Hz removed | V9 | exclude beta s42
+line/generalization/models/beta/s456,held-out-training,38ektqwa,https://wandb.ai/jm020827/calibration-free-eeg/runs/38ektqwa,finished,50Hz removed | V9 | exclude beta s456
+line/generalization/models/dong2023/s123,held-out-training,13w4nkp4,https://wandb.ai/jm020827/calibration-free-eeg/runs/13w4nkp4,finished,50Hz removed | V9 | exclude dong2023 s123
+line/generalization/models/dong2023/s42,held-out-training,2qipbb0x,https://wandb.ai/jm020827/calibration-free-eeg/runs/2qipbb0x,finished,50Hz removed | V9 | exclude dong2023 s42
+line/generalization/models/dong2023/s456,held-out-training,abjt3wcd,https://wandb.ai/jm020827/calibration-free-eeg/runs/abjt3wcd,finished,50Hz removed | V9 | exclude dong2023 s456
+line/generalization/models/lee/s123,held-out-training,qdac5ztb,https://wandb.ai/jm020827/calibration-free-eeg/runs/qdac5ztb,finished,50Hz removed | V9 | exclude lee s123
+line/generalization/models/lee/s42,held-out-training,5hrk8pva,https://wandb.ai/jm020827/calibration-free-eeg/runs/5hrk8pva,finished,50Hz removed | V9 | exclude lee s42
+line/generalization/models/lee/s456,held-out-training,kpkl4e5i,https://wandb.ai/jm020827/calibration-free-eeg/runs/kpkl4e5i,finished,50Hz removed | V9 | exclude lee s456
+line/generalization/models/nakanishi2015/s123,held-out-training,iqo4ch46,https://wandb.ai/jm020827/calibration-free-eeg/runs/iqo4ch46,finished,50Hz removed | V9 | exclude nakanishi2015 s123
+line/generalization/models/nakanishi2015/s42,held-out-training,6balrt7f,https://wandb.ai/jm020827/calibration-free-eeg/runs/6balrt7f,finished,50Hz removed | V9 | exclude nakanishi2015 s42
+line/generalization/models/nakanishi2015/s456,held-out-training,3nvpwzi8,https://wandb.ai/jm020827/calibration-free-eeg/runs/3nvpwzi8,finished,50Hz removed | V9 | exclude nakanishi2015 s456
+line/generalization/models/wang/s123,held-out-training,bqfv51nq,https://wandb.ai/jm020827/calibration-free-eeg/runs/bqfv51nq,finished,50Hz removed | V9 | exclude wang s123
+line/generalization/models/wang/s42,held-out-training,ap7yru0m,https://wandb.ai/jm020827/calibration-free-eeg/runs/ap7yru0m,finished,50Hz removed | V9 | exclude wang s42
+line/generalization/models/wang/s456,held-out-training,yrxy3ox9,https://wandb.ai/jm020827/calibration-free-eeg/runs/yrxy3ox9,finished,50Hz removed | V9 | exclude wang s456
+line/generalization/models/zhu/s123,held-out-training,lsuzr9xj,https://wandb.ai/jm020827/calibration-free-eeg/runs/lsuzr9xj,finished,50Hz removed | V9 | exclude zhu s123
+line/generalization/models/zhu/s42,held-out-training,eqsexskg,https://wandb.ai/jm020827/calibration-free-eeg/runs/eqsexskg,finished,50Hz removed | V9 | exclude zhu s42
+line/generalization/models/zhu/s456,held-out-training,6e1qxmgh,https://wandb.ai/jm020827/calibration-free-eeg/runs/6e1qxmgh,finished,50Hz removed | V9 | exclude zhu s456
+line/generalization/openbmi/scores,external-chronological,tbtsbh5d,https://wandb.ai/jm020827/calibration-free-eeg/runs/tbtsbh5d,finished,50Hz removed | V9 | untouched Lee test branch in recorded order
+line/generalization/openbmi/spectral_audit,incremental,fosiszu8,https://wandb.ai/jm020827/calibration-free-eeg/runs/fosiszu8,finished,50Hz removed | V9 | OpenBMI frequency audit and single-window replay
+line/generalization/robust/models/dual_both/s123,reliability,z1g4h8t1,https://wandb.ai/jm020827/calibration-free-eeg/runs/z1g4h8t1,finished,50Hz removed | V10 | dual_both s123
+line/generalization/robust/models/dual_both/s42,reliability,q5l5r58b,https://wandb.ai/jm020827/calibration-free-eeg/runs/q5l5r58b,finished,50Hz removed | V10 | dual_both s42
+line/generalization/robust/models/dual_both/s456,reliability,5m52y4t3,https://wandb.ai/jm020827/calibration-free-eeg/runs/5m52y4t3,finished,50Hz removed | V10 | dual_both s456
+line/generalization/robust/models/dual_clean/s123,reliability,20rkwmyk,https://wandb.ai/jm020827/calibration-free-eeg/runs/20rkwmyk,finished,50Hz removed | V10 | dual_clean s123
+line/generalization/robust/models/dual_clean/s42,reliability,afs3shuw,https://wandb.ai/jm020827/calibration-free-eeg/runs/afs3shuw,finished,50Hz removed | V10 | dual_clean s42
+line/generalization/robust/models/dual_clean/s456,reliability,iq0bauv8,https://wandb.ai/jm020827/calibration-free-eeg/runs/iq0bauv8,finished,50Hz removed | V10 | dual_clean s456
+line/generalization/robust/models/relative_only/s123,reliability,24lw1xb4,https://wandb.ai/jm020827/calibration-free-eeg/runs/24lw1xb4,finished,50Hz removed | V10 | relative_only s123
+line/generalization/robust/models/relative_only/s42,reliability,kope46t1,https://wandb.ai/jm020827/calibration-free-eeg/runs/kope46t1,finished,50Hz removed | V10 | relative_only s42
+line/generalization/robust/models/relative_only/s456,reliability,l4g09f40,https://wandb.ai/jm020827/calibration-free-eeg/runs/l4g09f40,finished,50Hz removed | V10 | relative_only s456
+line/generalization/robust/models/signed_both/s123,reliability,mqias3zz,https://wandb.ai/jm020827/calibration-free-eeg/runs/mqias3zz,finished,50Hz removed | V10 | signed_both s123
+line/generalization/robust/models/signed_both/s42,reliability,w8dbf1jo,https://wandb.ai/jm020827/calibration-free-eeg/runs/w8dbf1jo,finished,50Hz removed | V10 | signed_both s42
+line/generalization/robust/models/signed_both/s456,reliability,t2j2b3cs,https://wandb.ai/jm020827/calibration-free-eeg/runs/t2j2b3cs,finished,50Hz removed | V10 | signed_both s456
+line/generalization/robust/models/signed_clean/s123,reliability,gt87hidq,https://wandb.ai/jm020827/calibration-free-eeg/runs/gt87hidq,finished,50Hz removed | V10 | signed_clean s123
+line/generalization/robust/models/signed_clean/s42,reliability,25mzg6qb,https://wandb.ai/jm020827/calibration-free-eeg/runs/25mzg6qb,finished,50Hz removed | V10 | signed_clean s42
+line/generalization/robust/models/signed_clean/s456,reliability,xk94l2za,https://wandb.ai/jm020827/calibration-free-eeg/runs/xk94l2za,finished,50Hz removed | V10 | signed_clean s456
+line/generalization/robust/models/signed_jitter/s123,reliability,pgjxjz08,https://wandb.ai/jm020827/calibration-free-eeg/runs/pgjxjz08,finished,50Hz removed | V10 | signed_jitter s123
+line/generalization/robust/models/signed_jitter/s42,reliability,pzig0l1k,https://wandb.ai/jm020827/calibration-free-eeg/runs/pzig0l1k,finished,50Hz removed | V10 | signed_jitter s42
+line/generalization/robust/models/signed_jitter/s456,reliability,kzn3fql0,https://wandb.ai/jm020827/calibration-free-eeg/runs/kzn3fql0,finished,50Hz removed | V10 | signed_jitter s456
+line/generalization/robust/models/signed_noise/s123,reliability,oreehkz4,https://wandb.ai/jm020827/calibration-free-eeg/runs/oreehkz4,finished,50Hz removed | V10 | signed_noise s123
+line/generalization/robust/models/signed_noise/s42,reliability,gvii106f,https://wandb.ai/jm020827/calibration-free-eeg/runs/gvii106f,finished,50Hz removed | V10 | signed_noise s42
+line/generalization/robust/models/signed_noise/s456,reliability,054jr7rb,https://wandb.ai/jm020827/calibration-free-eeg/runs/054jr7rb,finished,50Hz removed | V10 | signed_noise s456
+line/generalization/robust/scored,reliability-final,d4o5c8g5,https://wandb.ai/jm020827/calibration-free-eeg/runs/d4o5c8g5,finished,50Hz removed | V10 | timing and noise held-out comparison
+line/generalization/stress,stress,duzgg1vj,https://wandb.ai/jm020827/calibration-free-eeg/runs/duzgg1vj,finished,"50Hz removed | V9 | noise, sudden failure and trigger phase"
+line/neural/bands_only/f0,zero-label,y2w7c397,https://wandb.ai/jm020827/calibration-free-eeg/runs/y2w7c397,finished,50Hz removed | V7-N | bands_only | fold0 s42
+line/neural/bands_only/f1,zero-label,nyvmwb4s,https://wandb.ai/jm020827/calibration-free-eeg/runs/nyvmwb4s,finished,50Hz removed | V7-N | bands_only | fold1 s123
+line/neural/bands_only/f2,zero-label,ak2z0gon,https://wandb.ai/jm020827/calibration-free-eeg/runs/ak2z0gon,finished,50Hz removed | V7-N | bands_only | fold2 s456
+line/neural/bands_only/f3,zero-label,r6oktqax,https://wandb.ai/jm020827/calibration-free-eeg/runs/r6oktqax,finished,50Hz removed | V7-N | bands_only | fold3 s2026
+line/neural/bands_only/f4,zero-label,h7jlyrh7,https://wandb.ai/jm020827/calibration-free-eeg/runs/h7jlyrh7,finished,50Hz removed | V7-N | bands_only | fold4 s3407
+line/neural/dry_only/f0,zero-label,u4tmtkxn,https://wandb.ai/jm020827/calibration-free-eeg/runs/u4tmtkxn,finished,50Hz removed | V7-N | dry_only | fold0 s42
+line/neural/dry_only/f1,zero-label,91jgnq0k,https://wandb.ai/jm020827/calibration-free-eeg/runs/91jgnq0k,finished,50Hz removed | V7-N | dry_only | fold1 s123
+line/neural/dry_only/f2,zero-label,azytiluc,https://wandb.ai/jm020827/calibration-free-eeg/runs/azytiluc,finished,50Hz removed | V7-N | dry_only | fold2 s456
+line/neural/dry_only/f3,zero-label,hxucl8ox,https://wandb.ai/jm020827/calibration-free-eeg/runs/hxucl8ox,finished,50Hz removed | V7-N | dry_only | fold3 s2026
+line/neural/dry_only/f4,zero-label,n01ckns5,https://wandb.ai/jm020827/calibration-free-eeg/runs/n01ckns5,finished,50Hz removed | V7-N | dry_only | fold4 s3407
+line/neural/no_cca/f0,zero-label,c138355z,https://wandb.ai/jm020827/calibration-free-eeg/runs/c138355z,finished,50Hz removed | V7-N | no_cca | fold0 s42
+line/neural/no_cca/f1,zero-label,lqzrhg1j,https://wandb.ai/jm020827/calibration-free-eeg/runs/lqzrhg1j,finished,50Hz removed | V7-N | no_cca | fold1 s123
+line/neural/no_cca/f2,zero-label,ldzqi8mx,https://wandb.ai/jm020827/calibration-free-eeg/runs/ldzqi8mx,finished,50Hz removed | V7-N | no_cca | fold2 s456
+line/neural/no_cca/f3,zero-label,zuow1tuk,https://wandb.ai/jm020827/calibration-free-eeg/runs/zuow1tuk,finished,50Hz removed | V7-N | no_cca | fold3 s2026
+line/neural/no_cca/f4,zero-label,zwpxe7b8,https://wandb.ai/jm020827/calibration-free-eeg/runs/zwpxe7b8,finished,50Hz removed | V7-N | no_cca | fold4 s3407
+line/neural/paired/f0,zero-label,vzwe6ns1,https://wandb.ai/jm020827/calibration-free-eeg/runs/vzwe6ns1,finished,50Hz removed | V7-N | paired | fold0 s42
+line/neural/paired/f1,zero-label,fpns6vrr,https://wandb.ai/jm020827/calibration-free-eeg/runs/fpns6vrr,finished,50Hz removed | V7-N | paired | fold1 s123
+line/neural/paired/f2,zero-label,ajdwqn3i,https://wandb.ai/jm020827/calibration-free-eeg/runs/ajdwqn3i,finished,50Hz removed | V7-N | paired | fold2 s456
+line/neural/paired/f3,zero-label,vnnexjza,https://wandb.ai/jm020827/calibration-free-eeg/runs/vnnexjza,finished,50Hz removed | V7-N | paired | fold3 s2026
+line/neural/paired/f4,zero-label,fmuhidrr,https://wandb.ai/jm020827/calibration-free-eeg/runs/fmuhidrr,finished,50Hz removed | V7-N | paired | fold4 s3407
+line/neural/paired_noise/f0,zero-label,ab52v9wc,https://wandb.ai/jm020827/calibration-free-eeg/runs/ab52v9wc,finished,50Hz removed | V7-N | paired_noise | fold0 s42
+line/neural/paired_noise/f1,zero-label,ilbz4b9z,https://wandb.ai/jm020827/calibration-free-eeg/runs/ilbz4b9z,finished,50Hz removed | V7-N | paired_noise | fold1 s123
+line/neural/paired_noise/f2,zero-label,ubu6o7tp,https://wandb.ai/jm020827/calibration-free-eeg/runs/ubu6o7tp,finished,50Hz removed | V7-N | paired_noise | fold2 s456
+line/neural/paired_noise/f3,zero-label,ipfei9d1,https://wandb.ai/jm020827/calibration-free-eeg/runs/ipfei9d1,finished,50Hz removed | V7-N | paired_noise | fold3 s2026
+line/neural/paired_noise/f4,zero-label,dlxdjf2y,https://wandb.ai/jm020827/calibration-free-eeg/runs/dlxdjf2y,finished,50Hz removed | V7-N | paired_noise | fold4 s3407
+line/neural/phase_only/f0,zero-label,guhwibfj,https://wandb.ai/jm020827/calibration-free-eeg/runs/guhwibfj,finished,50Hz removed | V7-N | phase_only | fold0 s42
+line/neural/phase_only/f1,zero-label,7pt4w5su,https://wandb.ai/jm020827/calibration-free-eeg/runs/7pt4w5su,finished,50Hz removed | V7-N | phase_only | fold1 s123
+line/neural/phase_only/f2,zero-label,gewgaqj9,https://wandb.ai/jm020827/calibration-free-eeg/runs/gewgaqj9,finished,50Hz removed | V7-N | phase_only | fold2 s456
+line/neural/phase_only/f3,zero-label,d6uvpe06,https://wandb.ai/jm020827/calibration-free-eeg/runs/d6uvpe06,finished,50Hz removed | V7-N | phase_only | fold3 s2026
+line/neural/phase_only/f4,zero-label,lbfcu028,https://wandb.ai/jm020827/calibration-free-eeg/runs/lbfcu028,finished,50Hz removed | V7-N | phase_only | fold4 s3407
+line/neural/shared/f0,zero-label,ov5pz4qn,https://wandb.ai/jm020827/calibration-free-eeg/runs/ov5pz4qn,finished,50Hz removed | V7-N | shared | fold0 s42
+line/neural/shared/f1,zero-label,m652u385,https://wandb.ai/jm020827/calibration-free-eeg/runs/m652u385,finished,50Hz removed | V7-N | shared | fold1 s123
+line/neural/shared/f2,zero-label,88el5tp6,https://wandb.ai/jm020827/calibration-free-eeg/runs/88el5tp6,finished,50Hz removed | V7-N | shared | fold2 s456
+line/neural/shared/f3,zero-label,3gui2ry7,https://wandb.ai/jm020827/calibration-free-eeg/runs/3gui2ry7,finished,50Hz removed | V7-N | shared | fold3 s2026
+line/neural/shared/f4,zero-label,b6pn4eg6,https://wandb.ai/jm020827/calibration-free-eeg/runs/b6pn4eg6,finished,50Hz removed | V7-N | shared | fold4 s3407
+line/neural/shared_noise/f0,zero-label,9jzsfeqt,https://wandb.ai/jm020827/calibration-free-eeg/runs/9jzsfeqt,finished,50Hz removed | V7-N | shared_noise | fold0 s42
+line/neural/shared_noise/f1,zero-label,6hef4p72,https://wandb.ai/jm020827/calibration-free-eeg/runs/6hef4p72,finished,50Hz removed | V7-N | shared_noise | fold1 s123
+line/neural/shared_noise/f2,zero-label,s9gaowta,https://wandb.ai/jm020827/calibration-free-eeg/runs/s9gaowta,finished,50Hz removed | V7-N | shared_noise | fold2 s456
+line/neural/shared_noise/f3,zero-label,xs2uyosg,https://wandb.ai/jm020827/calibration-free-eeg/runs/xs2uyosg,finished,50Hz removed | V7-N | shared_noise | fold3 s2026
+line/neural/shared_noise/f4,zero-label,cwihuo3c,https://wandb.ai/jm020827/calibration-free-eeg/runs/cwihuo3c,finished,50Hz removed | V7-N | shared_noise | fold4 s3407
+line/neural/stems/f0,zero-label,l91cfho6,https://wandb.ai/jm020827/calibration-free-eeg/runs/l91cfho6,finished,50Hz removed | V7-N | stems | fold0 s42
+line/neural/stems/f1,zero-label,jj64jfcm,https://wandb.ai/jm020827/calibration-free-eeg/runs/jj64jfcm,finished,50Hz removed | V7-N | stems | fold1 s123
+line/neural/stems/f2,zero-label,p2a1va12,https://wandb.ai/jm020827/calibration-free-eeg/runs/p2a1va12,finished,50Hz removed | V7-N | stems | fold2 s456
+line/neural/stems/f3,zero-label,rbh23mwa,https://wandb.ai/jm020827/calibration-free-eeg/runs/rbh23mwa,finished,50Hz removed | V7-N | stems | fold3 s2026
+line/neural/stems/f4,zero-label,cstjgaju,https://wandb.ai/jm020827/calibration-free-eeg/runs/cstjgaju,finished,50Hz removed | V7-N | stems | fold4 s3407
+line/neural/stems_noise/f0,zero-label,dqqhvqxo,https://wandb.ai/jm020827/calibration-free-eeg/runs/dqqhvqxo,finished,50Hz removed | V7-N | stems_noise | fold0 s42
+line/neural/stems_noise/f1,zero-label,h31p9g87,https://wandb.ai/jm020827/calibration-free-eeg/runs/h31p9g87,finished,50Hz removed | V7-N | stems_noise | fold1 s123
+line/neural/stems_noise/f2,zero-label,mctvziy6,https://wandb.ai/jm020827/calibration-free-eeg/runs/mctvziy6,finished,50Hz removed | V7-N | stems_noise | fold2 s456
+line/neural/stems_noise/f3,zero-label,qschm3dy,https://wandb.ai/jm020827/calibration-free-eeg/runs/qschm3dy,finished,50Hz removed | V7-N | stems_noise | fold3 s2026
+line/neural/stems_noise/f4,zero-label,62ocnqvj,https://wandb.ai/jm020827/calibration-free-eeg/runs/62ocnqvj,finished,50Hz removed | V7-N | stems_noise | fold4 s3407
+line/neural/unmatched/f0,zero-label,6zwcb3hp,https://wandb.ai/jm020827/calibration-free-eeg/runs/6zwcb3hp,finished,50Hz removed | V7-N | unmatched | fold0 s42
+line/neural/unmatched/f1,zero-label,yt5oauk0,https://wandb.ai/jm020827/calibration-free-eeg/runs/yt5oauk0,finished,50Hz removed | V7-N | unmatched | fold1 s123
+line/neural/unmatched/f2,zero-label,c3fftu5d,https://wandb.ai/jm020827/calibration-free-eeg/runs/c3fftu5d,finished,50Hz removed | V7-N | unmatched | fold2 s456
+line/neural/unmatched/f3,zero-label,jzwu90oc,https://wandb.ai/jm020827/calibration-free-eeg/runs/jzwu90oc,finished,50Hz removed | V7-N | unmatched | fold3 s2026
+line/neural/unmatched/f4,zero-label,hrhxcx9y,https://wandb.ai/jm020827/calibration-free-eeg/runs/hrhxcx9y,finished,50Hz removed | V7-N | unmatched | fold4 s3407
+line/neural/unmatched_noise/f0,zero-label,fmpkdctj,https://wandb.ai/jm020827/calibration-free-eeg/runs/fmpkdctj,finished,50Hz removed | V7-N | unmatched_noise | fold0 s42
+line/neural/unmatched_noise/f1,zero-label,h8iur3o4,https://wandb.ai/jm020827/calibration-free-eeg/runs/h8iur3o4,finished,50Hz removed | V7-N | unmatched_noise | fold1 s123
+line/neural/unmatched_noise/f2,zero-label,m13tw27v,https://wandb.ai/jm020827/calibration-free-eeg/runs/m13tw27v,finished,50Hz removed | V7-N | unmatched_noise | fold2 s456
+line/neural/unmatched_noise/f3,zero-label,6k1u2ok1,https://wandb.ai/jm020827/calibration-free-eeg/runs/6k1u2ok1,finished,50Hz removed | V7-N | unmatched_noise | fold3 s2026
+line/neural/unmatched_noise/f4,zero-label,yttf1kf5,https://wandb.ai/jm020827/calibration-free-eeg/runs/yttf1kf5,finished,50Hz removed | V7-N | unmatched_noise | fold4 s3407
+line/neural/wet_only/f0,zero-label,th1ki5n5,https://wandb.ai/jm020827/calibration-free-eeg/runs/th1ki5n5,finished,50Hz removed | V7-N | wet_only | fold0 s42
+line/neural/wet_only/f1,zero-label,gg90y2jd,https://wandb.ai/jm020827/calibration-free-eeg/runs/gg90y2jd,finished,50Hz removed | V7-N | wet_only | fold1 s123
+line/neural/wet_only/f2,zero-label,bqrqi381,https://wandb.ai/jm020827/calibration-free-eeg/runs/bqrqi381,finished,50Hz removed | V7-N | wet_only | fold2 s456
+line/neural/wet_only/f3,zero-label,du8z4a8o,https://wandb.ai/jm020827/calibration-free-eeg/runs/du8z4a8o,finished,50Hz removed | V7-N | wet_only | fold3 s2026
+line/neural/wet_only/f4,zero-label,673ivfpv,https://wandb.ai/jm020827/calibration-free-eeg/runs/673ivfpv,finished,50Hz removed | V7-N | wet_only | fold4 s3407
+line/stream,online-simulation,lezgvo1v,https://wandb.ai/jm020827/calibration-free-eeg/runs/lezgvo1v,finished,"50Hz removed | V8 | zero labels, causal user context, 10 orders"
+line/summary,final-results,sgjg4mk9,https://wandb.ai/jm020827/calibration-free-eeg/runs/sgjg4mk9,finished,50Hz removed | Six SSVEP cohorts | calibration curve and paired effects
+neural/bands_only/f0,zero-label,teic1ziw,https://wandb.ai/jm020827/calibration-free-eeg/runs/teic1ziw,finished,V7-N | bands_only | fold0 s42
+neural/bands_only/f1,zero-label,0ed7gyc8,https://wandb.ai/jm020827/calibration-free-eeg/runs/0ed7gyc8,finished,V7-N | bands_only | fold1 s123
+neural/bands_only/f2,zero-label,knka03p8,https://wandb.ai/jm020827/calibration-free-eeg/runs/knka03p8,finished,V7-N | bands_only | fold2 s456
+neural/bands_only/f3,zero-label,l901b6zy,https://wandb.ai/jm020827/calibration-free-eeg/runs/l901b6zy,finished,V7-N | bands_only | fold3 s2026
+neural/bands_only/f4,zero-label,vwb5sku3,https://wandb.ai/jm020827/calibration-free-eeg/runs/vwb5sku3,finished,V7-N | bands_only | fold4 s3407
+neural/dry_only/f0,zero-label,3g9k8gkf,https://wandb.ai/jm020827/calibration-free-eeg/runs/3g9k8gkf,finished,V7-N | dry_only | fold0 s42
+neural/dry_only/f1,zero-label,ag5foi4l,https://wandb.ai/jm020827/calibration-free-eeg/runs/ag5foi4l,finished,V7-N | dry_only | fold1 s123
+neural/dry_only/f2,zero-label,clwgh6kv,https://wandb.ai/jm020827/calibration-free-eeg/runs/clwgh6kv,finished,V7-N | dry_only | fold2 s456
+neural/dry_only/f3,zero-label,0ppdsvpo,https://wandb.ai/jm020827/calibration-free-eeg/runs/0ppdsvpo,finished,V7-N | dry_only | fold3 s2026
+neural/dry_only/f4,zero-label,3t8l2ge8,https://wandb.ai/jm020827/calibration-free-eeg/runs/3t8l2ge8,finished,V7-N | dry_only | fold4 s3407
+neural/no_cca/f0,zero-label,drkq74w8,https://wandb.ai/jm020827/calibration-free-eeg/runs/drkq74w8,finished,V7-N | no_cca | fold0 s42
+neural/no_cca/f1,zero-label,0q209g8w,https://wandb.ai/jm020827/calibration-free-eeg/runs/0q209g8w,finished,V7-N | no_cca | fold1 s123
+neural/no_cca/f2,zero-label,yaqex3iw,https://wandb.ai/jm020827/calibration-free-eeg/runs/yaqex3iw,finished,V7-N | no_cca | fold2 s456
+neural/no_cca/f3,zero-label,76ek1nkj,https://wandb.ai/jm020827/calibration-free-eeg/runs/76ek1nkj,finished,V7-N | no_cca | fold3 s2026
+neural/no_cca/f4,zero-label,snfj15yz,https://wandb.ai/jm020827/calibration-free-eeg/runs/snfj15yz,finished,V7-N | no_cca | fold4 s3407
+neural/paired/f0,zero-label,8ytt5ysv,https://wandb.ai/jm020827/calibration-free-eeg/runs/8ytt5ysv,finished,V7-N | paired | fold0 s42
+neural/paired/f1,zero-label,g7twaoaq,https://wandb.ai/jm020827/calibration-free-eeg/runs/g7twaoaq,finished,V7-N | paired | fold1 s123
+neural/paired/f2,zero-label,kxmi4zj0,https://wandb.ai/jm020827/calibration-free-eeg/runs/kxmi4zj0,finished,V7-N | paired | fold2 s456
+neural/paired/f3,zero-label,5h24ph5b,https://wandb.ai/jm020827/calibration-free-eeg/runs/5h24ph5b,finished,V7-N | paired | fold3 s2026
+neural/paired/f4,zero-label,l302kf32,https://wandb.ai/jm020827/calibration-free-eeg/runs/l302kf32,finished,V7-N | paired | fold4 s3407
+neural/paired_noise/f0,zero-label,xjl0hbkl,https://wandb.ai/jm020827/calibration-free-eeg/runs/xjl0hbkl,finished,V7-N | paired_noise | fold0 s42
+neural/paired_noise/f1,zero-label,aath3cz2,https://wandb.ai/jm020827/calibration-free-eeg/runs/aath3cz2,finished,V7-N | paired_noise | fold1 s123
+neural/paired_noise/f2,zero-label,4w86ktpm,https://wandb.ai/jm020827/calibration-free-eeg/runs/4w86ktpm,finished,V7-N | paired_noise | fold2 s456
+neural/paired_noise/f3,zero-label,bebgcu70,https://wandb.ai/jm020827/calibration-free-eeg/runs/bebgcu70,finished,V7-N | paired_noise | fold3 s2026
+neural/paired_noise/f4,zero-label,c2hl6wtd,https://wandb.ai/jm020827/calibration-free-eeg/runs/c2hl6wtd,finished,V7-N | paired_noise | fold4 s3407
+neural/shared/f0,zero-label,6gm0qyqx,https://wandb.ai/jm020827/calibration-free-eeg/runs/6gm0qyqx,finished,V7-N | shared | fold0 s42
+neural/shared/f1,zero-label,ufmcmpj4,https://wandb.ai/jm020827/calibration-free-eeg/runs/ufmcmpj4,finished,V7-N | shared | fold1 s123
+neural/shared/f2,zero-label,7a34gowi,https://wandb.ai/jm020827/calibration-free-eeg/runs/7a34gowi,finished,V7-N | shared | fold2 s456
+neural/shared/f3,zero-label,7jzvn5y2,https://wandb.ai/jm020827/calibration-free-eeg/runs/7jzvn5y2,finished,V7-N | shared | fold3 s2026
+neural/shared/f4,zero-label,8eftj57u,https://wandb.ai/jm020827/calibration-free-eeg/runs/8eftj57u,finished,V7-N | shared | fold4 s3407
+neural/stems/f0,zero-label,9jicyfjp,https://wandb.ai/jm020827/calibration-free-eeg/runs/9jicyfjp,finished,V7-N | stems | fold0 s42
+neural/stems/f1,zero-label,ydnu82nv,https://wandb.ai/jm020827/calibration-free-eeg/runs/ydnu82nv,finished,V7-N | stems | fold1 s123
+neural/stems/f2,zero-label,npl6pmd1,https://wandb.ai/jm020827/calibration-free-eeg/runs/npl6pmd1,finished,V7-N | stems | fold2 s456
+neural/stems/f3,zero-label,omul6y3a,https://wandb.ai/jm020827/calibration-free-eeg/runs/omul6y3a,finished,V7-N | stems | fold3 s2026
+neural/stems/f4,zero-label,in9uc54m,https://wandb.ai/jm020827/calibration-free-eeg/runs/in9uc54m,finished,V7-N | stems | fold4 s3407
+neural/stems_noise/f0,zero-label,u833rybp,https://wandb.ai/jm020827/calibration-free-eeg/runs/u833rybp,finished,V7-N | stems_noise | fold0 s42
+neural/stems_noise/f1,zero-label,vn3rnjam,https://wandb.ai/jm020827/calibration-free-eeg/runs/vn3rnjam,finished,V7-N | stems_noise | fold1 s123
+neural/stems_noise/f2,zero-label,idayxxtb,https://wandb.ai/jm020827/calibration-free-eeg/runs/idayxxtb,finished,V7-N | stems_noise | fold2 s456
+neural/stems_noise/f3,zero-label,tgyhvrqg,https://wandb.ai/jm020827/calibration-free-eeg/runs/tgyhvrqg,finished,V7-N | stems_noise | fold3 s2026
+neural/stems_noise/f4,zero-label,w4gent38,https://wandb.ai/jm020827/calibration-free-eeg/runs/w4gent38,finished,V7-N | stems_noise | fold4 s3407
+neural/unmatched/f0,zero-label,ctxleuxf,https://wandb.ai/jm020827/calibration-free-eeg/runs/ctxleuxf,finished,V7-N | unmatched | fold0 s42
+neural/unmatched/f1,zero-label,4bw28paw,https://wandb.ai/jm020827/calibration-free-eeg/runs/4bw28paw,finished,V7-N | unmatched | fold1 s123
+neural/unmatched/f2,zero-label,xqlcs0kl,https://wandb.ai/jm020827/calibration-free-eeg/runs/xqlcs0kl,finished,V7-N | unmatched | fold2 s456
+neural/unmatched/f3,zero-label,dgfvuz0o,https://wandb.ai/jm020827/calibration-free-eeg/runs/dgfvuz0o,finished,V7-N | unmatched | fold3 s2026
+neural/unmatched/f4,zero-label,vg4ok2z8,https://wandb.ai/jm020827/calibration-free-eeg/runs/vg4ok2z8,finished,V7-N | unmatched | fold4 s3407
+neural/unmatched_noise/f0,zero-label,m7gloa7x,https://wandb.ai/jm020827/calibration-free-eeg/runs/m7gloa7x,finished,V7-N | unmatched_noise | fold0 s42
+neural/unmatched_noise/f1,zero-label,1zn8py9s,https://wandb.ai/jm020827/calibration-free-eeg/runs/1zn8py9s,finished,V7-N | unmatched_noise | fold1 s123
+neural/unmatched_noise/f2,zero-label,hdx648u6,https://wandb.ai/jm020827/calibration-free-eeg/runs/hdx648u6,finished,V7-N | unmatched_noise | fold2 s456
+neural/unmatched_noise/f3,zero-label,iojcqgbe,https://wandb.ai/jm020827/calibration-free-eeg/runs/iojcqgbe,finished,V7-N | unmatched_noise | fold3 s2026
+neural/unmatched_noise/f4,zero-label,402qd9fh,https://wandb.ai/jm020827/calibration-free-eeg/runs/402qd9fh,finished,V7-N | unmatched_noise | fold4 s3407

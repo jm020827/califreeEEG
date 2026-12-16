@@ -133,7 +133,7 @@ case "$command" in
     source_runtime
     python scripts/migrate_label_alignment.py \
       --processed-dir "$EEG_DATA_ROOT/processed/beta_v1" \
-      --processed-dir "$EEG_DATA_ROOT/processed/wang_v1" "$@"
+      --processed-dir "$EEG_DATA_ROOT/processed/wang_v2" "$@"
     ;;
   smoke)
     source_runtime
@@ -202,7 +202,7 @@ case "$command" in
     ;;
   research)
     source_runtime
-    for required in wang_v1 beta_v1; do
+    for required in wang_v2 beta_v1; do
       [[ -f "$EEG_DATA_ROOT/processed/$required/signals.h5" ]] || {
         echo "Missing $required. Run: bash scripts/cfeg.sh assets beta wang" >&2
         exit 1
@@ -218,7 +218,7 @@ case "$command" in
     run_eval_preset beta-to-wang "$CFEG_EXPERIMENT_ROOT/research/beta_to_wang/best.pt"
     run_stress_suite \
       "$CFEG_EXPERIMENT_ROOT/research/beta_to_wang/best.pt" \
-      "$EEG_DATA_ROOT/processed/wang_v1" \
+      "$EEG_DATA_ROOT/processed/wang_v2" \
       "$CFEG_EXPERIMENT_ROOT/research/beta_to_wang/eval"
     if [[ -f "$EEG_DATA_ROOT/processed/wearable_v1/signals.h5" ]]; then
       run_train_preset wearable-loso

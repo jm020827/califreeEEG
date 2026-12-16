@@ -91,7 +91,8 @@ def prepare(raw_dir: Path, out_dir: Path, cfg: dict) -> None:
                             "canonical_channel_ids": slot_ids,
                             "impedance_mean_kohm": None if imp is None else float(np.mean(imp)),
                             "impedance_max_kohm": None if imp is None else float(np.max(imp)),
-                            "reattach_flag": block_index == 0,
+                            # A first block is not an independently measured reattachment.
+                            "reattach_flag": None,
                             "time_since_last_session_hours": None,
                             "environment_note_code": "unknown",
                             "source_file": str(file),

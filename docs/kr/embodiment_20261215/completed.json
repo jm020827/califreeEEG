@@ -1,0 +1,36 @@
+{
+  "study": "20261215_embodiment_v7",
+  "runs": 270,
+  "finished": 270,
+  "training_fits": 235,
+  "evaluations_and_summaries": 35,
+  "verified_tables": [
+    "accuracy.csv",
+    "v11_accuracy.csv",
+    "v11_budget.csv"
+  ],
+  "jobs": {
+    "zero-label": 115,
+    "episodic-device": 45,
+    "filter": 30,
+    "reliability": 21,
+    "held-out-training": 18,
+    "calibration-cost": 7,
+    "incremental": 6,
+    "episodic-source": 6,
+    "held-out-inference": 5,
+    "episodic-evaluation": 5,
+    "reference": 2,
+    "personal": 1,
+    "external": 1,
+    "filter-summary": 1,
+    "episodic-exposure": 1,
+    "episodic-summary": 1,
+    "external-chronological": 1,
+    "reliability-final": 1,
+    "stress": 1,
+    "online-simulation": 1,
+    "final-results": 1
+  },
+  "group_url": "https://wandb.ai/jm020827/calibration-free-eeg/groups/20261215_embodiment_v7"
+}

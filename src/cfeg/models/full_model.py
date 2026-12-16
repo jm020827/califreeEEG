@@ -8,6 +8,7 @@ from torch import nn
 from cfeg.constants import CATEGORICAL_VOCABS
 from cfeg.models.adapters import BottleneckAdapter, ConditionedAdapter
 from cfeg.models.backbones.reve import REVEBackbone
+from cfeg.models.backbones.spera import SPERABackbone
 from cfeg.models.backbones.tiny_transformer import TinyEEGTransformerBackbone
 from cfeg.models.condition_encoder import ConditionEncoder
 from cfeg.models.heads import ClassificationHead, HarmonicPowerPrior, HarmonicResidualGate
@@ -55,6 +56,9 @@ class ConditionedEEGDecoder(nn.Module):
             reve_cfg.setdefault("freeze", True)
             reve_cfg.setdefault("d_model", d_model)
             self.backbone = REVEBackbone(reve_cfg)
+            d_model = self.backbone.d_model
+        elif name == "spera":
+            self.backbone = SPERABackbone(dict(backbone_cfg))
             d_model = self.backbone.d_model
         else:
             raise ValueError(f"Unknown backbone: {name}")

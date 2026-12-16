@@ -1,0 +1,20 @@
+{
+  "study": "20261215_embodiment_v7",
+  "recorded_before_scoring": true,
+  "question": "Can a frequency decoder trained on other people retain dry-headband accuracy without any new-user data, and does learning from matched wet/dry responses contribute?",
+  "dataset": "Zhu wearable, original dry=0 wet=1, frequency-sorted targets, 200 Hz, 8 posterior channels, 2 seconds",
+  "units": "labels per person per electrode, 12 targets. Prior wet labels count even with zero dry labels. No impedance, demographics or subject IDs as inputs.",
+  "fixed_audit_only_train": [1,2,3,4,5],
+  "v6_splits": [42,123,456,2026,3407],
+  "primary_folds": {"seed": 20261215, "count": 5, "test": "one disjoint fold of the other 97 participants", "validation": "next fold cyclically", "source": "all remaining people, both electrodes together. Each person tested once."},
+  "protocol": {"support_blocks": [1,2,3,4], "labels": [0,12,24,48], "query_blocks": [5,6,7,8,9,10], "fixed_trials_per_electrode": 72, "zero": "only the current waveform. No prior labels, unlabeled stream, personal statistics, other electrode, joint decoding or trial order.", "wet_history": "Only the confirmed wet-first subgroup allows an earlier-wet interpretation. Otherwise report offline transfer."},
+  "baseline": ["project FBCCA", "personal template CCA with FBCCA", "ensemble TRCA for 24 and 48, shrinkage from validation", "ET-FBCCA style wet transfer", "FBCCA and eTRCA score fusion", "source-only population template"],
+  "v6_gate": "Use original five split-specific validation deltas at 48 dry vs 0 FBCCA. Require >=3 pp for a V6 low-rank sweep on that split. V7 is an independent zero-calibration experiment regardless of this comparison.",
+  "v7_zero": ["dry-only", "joint shared encoder", "sensor stems with shared candidate decoder", "paired cross-electrode alignment", "different-person same-target pairing control", "paired plus noise augmentation", "fixed analytical population transfer"],
+  "v7_personal": "Score-level combination with personal decoder selected only on validation; report 0/12/24/48. Evaluate wet-to-dry separately.",
+  "primary": "Paired aligned + noise versus full FBCCA on identical new-user dry recordings at 0. Additional models and a validation-selected model are secondary. Compare aligned against unpaired and wrong-person ablations, not only against FBCCA.",
+  "practical_goal": "At most 2 pp below the stronger validation-selected 48-dry classical method and no more than 2 pp below FBCCA. Compare the 48-label augmented decoder too. If 48 labels confer less than 3 pp, avoid claiming an identifiable 48-label saving. Assess paired 95% participant bootstrap differences and fraction helped; not a clinical noninferiority trial.",
+  "robustness": "Separate held-out synthetic pink noise and one corrupted channel. No tuning on corruptions or test labels. Clean dry is primary.",
+  "scope": "Exploratory re-analysis of a previously used dataset. Both headbands are known types. No claims about new installations, simultaneous clean-noisy pairs, or zero-shot to new hardware.",
+  "references": ["https://arxiv.org/abs/2409.20537","https://github.com/mnakanishi/TRCA-SSVEP","https://www.mdpi.com/1424-8220/21/4/1256","https://bci.med.tsinghua.edu.cn/upload/zhufangkun/Readme.pdf","https://figshare.com/articles/dataset/13560281"]
+}

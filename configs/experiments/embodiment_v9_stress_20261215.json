@@ -1,0 +1,8 @@
+{
+  "question": "Does zero-label adaptation survive a noisy recording or a change in trigger timing? What if the signal deteriorates in the middle of a session?",
+  "protocol": "Held-out Zhu dry. Freeze all three V9 models trained without any Zhu data. Empty 72-query simulation for 97 participants in the same 10 orders as V9. Same independent FBCCA teacher, no personalized priors.",
+  "views": ["clean after 50 Hz suppression", "use original dry signals including mains pickup", "pink5", "contact", "constant +20ms reference offset", "per-trial uniform timing jitter +/-10ms", "per-trial uniform timing jitter +/-20ms", "per-trial uniform timing jitter +/-40ms", "switch second half to contact", "switch second half to pink5"],
+  "jitter": "Rotate both quadrature streams by harmonic number times 2 pi f times sampled lag. Does not alter the trial spectrum or FBCCA. A reference-phase sensitivity probe, not actual shifted physical recordings.",
+  "comparison": "Score FBCCA, V9 frozen, simple rule and V9 learned adaptation, before and after half. Keep all results. Evaluate the previous matched V7 noise augmentation ablations on the held-out synthetic signals separately.",
+  "limitations": "Pink noise at 5 dB and a single randomly chosen channel at -5 dB Gaussian SNR are synthetic challenges, not loose electrode measurements. Do not claim that real motion or hardware setup has been solved."
+}

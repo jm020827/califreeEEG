@@ -1,0 +1,38 @@
+{
+  "objective": "Evaluate whether more SSVEP users and small, supervised per-user adapter updates reduce the required labeled calibration; extend the frozen-REVE comparison to separate motor-imagery and mental-arithmetic tasks",
+  "gpu": {"index": 2, "count": 1, "uuid": "GPU-a52b67f1-cc3d-eab5-b73b-503ca09d35f5", "prepare_hours": 2, "job_hours": 8, "tmux": "cfeg-calibration-v4-gpu2"},
+  "storage": {"root": "/home/jm020827/califreeEEG-data", "maximum_total_gb": 200, "minimum_shared_filesystem_free_gb": 100, "new_raw_downloads": false},
+  "backbone": "Official pretrained REVE-base, frozen; no SPERA, scratch, LoRA or backbone fine-tuning",
+  "lee_recovery": {"subjects": 54, "sessions": [1, 2], "flat_policy": "Zero and explicitly mask missing channels, exclude them from REVE context and spectral evidence; do not drop whole users or silently amplify flat traces"},
+  "ssvep": {
+    "seeds": [42, 123, 456],
+    "methods": ["reve_candidate", "spectral_candidate", "reve_clean"],
+    "data_arms": ["lee6", "lee_all"],
+    "paired_expansion": "Both arms evaluate identical full-cohort held-out users. lee6 chooses six Lee source-training users; lee_all uses all Lee source-training users. Neither includes validation/test users in fitting.",
+    "training_sources": ["wang", "beta", "nakanishi2015", "lee2019_ssvep", "dong2023"],
+    "kalunga": "No source fitting/statistics/selection. Previously inspected external cohort, so follow-up findings are exploratory, not a new untouched confirmatory test.",
+    "source_selection": "Wang+BETA validation users only; mean clean/Gaussian/channel accuracy; maximum40epochs, patience10,32updates/epoch",
+    "personal": "0/1/2 labeled trials per candidate; fixed query reserved before adaptation. Compare no update, template fusion and actual adapter gradient updates. Source-validation selects steps0/5/20 and template weight; never query labels.",
+    "session": "Lee support session1/query session2. Other single-session cohorts use disjoint support/query; Kalunga recording identifiers do not establish separate calendar visits.",
+    "fits": 18
+  },
+  "separate_tasks": {
+    "datasets": ["physionet_mi", "bnci2014_001", "mental_arithmetic"],
+    "methods": ["linear_clean", "adapter_clean", "adapter_noise"],
+    "seeds": [42, 123, 456],
+    "split": "Existing immutable subject-disjoint train/validation/test split; three initialization repetitions, not three new subject splits",
+    "model": "Mean-pooled pretrained REVE features, task-specific classifier; optional zero-initialized residual512->64->512 adapter",
+    "training": "Same paired clean batches/updates; adapter_noise adds matched noisy-view CE and0.05 consistency; train-only feature normalization",
+    "personal": "0/1/2 labeled examples per class, fixed query; source validation chooses actual small-classifier/adapter update steps",
+    "fits": 27,
+    "no_label_mixing": true
+  },
+  "evaluation": {
+    "conditions": ["clean", "Gaussian10dB", "one_channel_minus5dB_others20dB"],
+    "primary": "No personal labels, k=0",
+    "secondary": "Subject-macro accuracy and balanced accuracy versus labeled calibration budget; same query across budgets/methods",
+    "augmentation_limit": "Fixed deterministic synthetic views, not independently measured electrode-contact or movement noise",
+    "limits": ["No evidence here for shorter sensor installation/contact calibration", "Offline zero-phase filtering is not an online latency measurement", "Public-test cohorts have informed previous development", "REVE pretraining overlap and cross-dataset subject identity are unknown", "No success or calibration reduction is guaranteed"]
+  },
+  "wandb": {"entity": "jm020827", "project": "calibration-free-eeg", "group": "20261027_calibration_transfer_v4"}
+}

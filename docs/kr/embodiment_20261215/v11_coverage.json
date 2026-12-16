@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-15",
+  "study": "V11",
+  "fits": 51,
+  "bootstrap": 25000,
+  "bootstrap_seed": 20261215,
+  "sequences": {
+    "hard": {
+      "people": 97,
+      "matches": 6984,
+      "decisions": 6984,
+      "max_error": 5.7220458984375e-06,
+      "future_checks": 97,
+      "protocol": "9d0cd1fdd5f91c4b40f14c07295ee47103a93e3c133d868fd575cf93d763b56b"
+    },
+    "soft": {
+      "people": 97,
+      "matches": 6984,
+      "decisions": 6984,
+      "max_error": 5.7220458984375e-06,
+      "future_checks": 97,
+      "protocol": "9d0cd1fdd5f91c4b40f14c07295ee47103a93e3c133d868fd575cf93d763b56b"
+    },
+    "wet": {
+      "people": 97,
+      "matches": 6984,
+      "decisions": 6984,
+      "max_error": 7.62939453125e-06,
+      "future_checks": 97,
+      "protocol": "9d0cd1fdd5f91c4b40f14c07295ee47103a93e3c133d868fd575cf93d763b56b"
+    },
+    "dry": {
+      "people": 97,
+      "matches": 6984,
+      "decisions": 6984,
+      "max_error": 5.7220458984375e-06,
+      "future_checks": 97,
+      "protocol": "9d0cd1fdd5f91c4b40f14c07295ee47103a93e3c133d868fd575cf93d763b56b"
+    },
+    "joint": {
+      "people": 97,
+      "matches": 6984,
+      "decisions": 6984,
+      "max_error": 7.62939453125e-06,
+      "future_checks": 97,
+      "protocol": "9d0cd1fdd5f91c4b40f14c07295ee47103a93e3c133d868fd575cf93d763b56b"
+    }
+  },
+  "plan": "9d0cd1fdd5f91c4b40f14c07295ee47103a93e3c133d868fd575cf93d763b56b",
+  "step_decisions": 34920,
+  "step_matches": 34920,
+  "future_checks": 485
+}

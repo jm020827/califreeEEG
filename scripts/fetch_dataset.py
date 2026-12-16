@@ -103,7 +103,7 @@ def main() -> None:
         print("Next:")
         print(
             "  python scripts/prepare_dataset.py --dataset wang "
-            f"--raw_dir {raw_dir} --out_dir $EEG_DATA_ROOT/processed/wang_v1 --config configs/data/wang.yaml"
+            f"--raw_dir {raw_dir} --out_dir $EEG_DATA_ROOT/processed/wang_v2 --config configs/data/wang.yaml"
         )
 
 

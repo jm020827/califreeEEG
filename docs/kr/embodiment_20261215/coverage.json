@@ -1,0 +1,9 @@
+{
+  "training_fits": 184,
+  "participant_bootstrap": 25000,
+  "seed": 20261215,
+  "replay_matches": 55608,
+  "line_corrected": true,
+  "date": "2026-12-15",
+  "reuse": "retrospective open EEG"
+}

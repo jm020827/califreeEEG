@@ -2,7 +2,7 @@ run_name: saved_split_noise
 mode: saved_split
 data:
   processed_dirs:
-  - ${env:EEG_DATA_ROOT}/processed/wang_v1
+  - ${env:EEG_DATA_ROOT}/processed/wang_v2
   - ${env:EEG_DATA_ROOT}/processed/beta_v1
 split_csv: null
 split_name: test

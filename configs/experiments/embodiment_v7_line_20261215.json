@@ -1,0 +1,8 @@
+{
+  "change": "Secondary matched reanalysis after inspecting the initial FBCCA and TRCA results. Original scores and planned comparison must still be reported.",
+  "source_diagnosis": "For fixed training users 1-5, the 50 Hz FFT bin averaged 64.5% of normalized dry-channel power and 54.5% of wet-channel power. Original preprocessing had no notch.",
+  "fixed_rule": "For each 2 second trial independently regress sine and cosine at 50 Hz, each multiplied by 1 and centered time. Re-standardize, then apply identical filter banks. No estimation across trials.",
+  "why": "Remove grid-locked energy and linear amplitude/phase drift without blanking entire 48-52 Hz band. Nearby fourth and fifth harmonics could still be attenuated.",
+  "report": "Original and corrected baselines and transferred models, same participants/queries. Never compare a cleaned learned decoder to only an uncleaned reference. V6 gates remain those of the original project.",
+  "personal_addendum": "Also compare a fixed phase-preserving individual matched filter and posterior fusion with the population model. Whole-subject paired uncertainty, no early stopping or method selection on test users."
+}
