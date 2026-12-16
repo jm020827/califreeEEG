@@ -60,7 +60,11 @@ V11은 로봇에서 쓰이는 장비 간 지식 공유 개념을 EEG에 적용�
 | [전체 실행 수](completed.json), [W&B 개별 링크](wandb_runs.csv) | 반복 학습과 분할을 포함한 학습 235건 및 평가와 집계 35건이다. 주요 결과표 세 개의 SHA-256을 W&B와 대조했다. |
 | [V11 추론 안내](v11_inference.md), [가중치 검증](v11_bundle.json), [V9 및 V10 추론 안내](inference.md), [가중치 검증](bundle.json) | 저장소의 `artifacts` 폴더에 코드와 가중치를 압축했다. 원본 뇌파와 로그인 정보는 포함하지 않았다. |
 
-## 이 서버에서 다시 확인하기
+## 다른 서버로 옮기기
+
+[V11 복원 안내](restore_v11.md)에 따라 `source scripts/restore_v11.sh`를 실행한다. 기존 연구 서버의 디스크 경로와 가상환경이 없어도 V11을 사용할 수 있다.
+
+## 기존 연구 서버에서 다시 확인하기
 
 장비 제약으로 비어 있는 GPU가 없어 CPU에서 소형 모델을 학습했다. 작업은 tmux에서 수행했다. 실행 설정은 [실험 계획 폴더](../../../configs/experiments/)의 `embodiment_*_20261215.json`에 있다. V11의 [주요 비교](../../../configs/experiments/embodiment_v11_causal_20261215.json)와 [사후 보정량 분석](../../../configs/experiments/embodiment_v11_budget_20261215.json)을 구분했다.
 

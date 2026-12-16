@@ -1,8 +1,21 @@
 # Calibration-Free EEG Decoding
 
-EEG와 획득조건 metadata를 함께 사용해 unseen subject, dataset, channel layout, wet/dry electrode에서 calibration-free SSVEP decoding을 평가하는 연구 코드다. Tiny Transformer는 smoke용이고 최종 구성은 frozen REVE token과 metadata prompt를 trainable cross-attention으로 결합한다.
+새 사용자가 SSVEP 해독기를 쓰기 전에 제공해야 하는 정답 기록을 얼마나 줄일 수 있는지 연구한다. [최신 V11 결과](docs/kr/embodiment_20261215/README.md)에는 공통 모델을 고정한 뒤 다른 사용자의 건식 및 습식 전극 기록으로 추가 학습한 실험과 개인 보정량별 성능이 있다.
 
-## 현재 서버 quickstart
+## 새 서버에서 V11 이어가기
+
+Git에는 코드, 설정, 보고서, 집계표가 있다. 모델과 가공 데이터는 비공개 Hugging Face 저장소에서 한 번 복원한다. Linux의 Bash와 Python 3.11~3.13 환경에서 저장소 루트로 이동한 뒤 실행한다.
+
+~~~bash
+git pull --ff-only
+source scripts/restore_v11.sh
+~~~
+
+처음 받는 서버에서는 먼저 `git clone https://github.com/jm020827/califreeEEG.git`으로 복제하고 `cd califreeEEG` 후 두 번째 줄을 실행한다. 스크립트가 독립된 CPU 환경을 준비하고 HF에서 약 1.26 GB를 받아 무결성을 검사한 뒤 모델을 로드한다. HF 로그인 정보가 없으면 터미널에서 읽기 토큰을 한 번 묻는다. 추론만 필요하면 `source scripts/restore_v11.sh --inference-only`로 모델 묶음 약 2.7 MB만 받는다. 파이썬 패키지 용량은 별도다.
+
+새 터미널에서는 `source scripts/env_v11.sh`로 다시 활성화한다. [저장 경로 변경, 재현 절차와 포함 범위](docs/kr/embodiment_20261215/restore_v11.md)를 참고한다.
+
+## 기존 서버에서 REVE 및 초기 실험 준비
 
 ~~~bash
 git clone https://github.com/jm020827/califreeEEG.git
